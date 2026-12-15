@@ -1,0 +1,64 @@
+{
+ "phases": [
+  {
+   "tag": "base",
+   "runs": 20,
+   "intensity": "med",
+   "probe_seconds": 40,
+   "trunk_mode": "droptail",
+   "victim_defense": "none"
+  },
+  {
+   "tag": "int_low",
+   "runs": 8,
+   "intensity": "low",
+   "probe_seconds": 40,
+   "trunk_mode": "droptail",
+   "victim_defense": "none"
+  },
+  {
+   "tag": "int_high",
+   "runs": 8,
+   "intensity": "high",
+   "probe_seconds": 40,
+   "trunk_mode": "droptail",
+   "victim_defense": "none"
+  },
+  {
+   "tag": "mixed",
+   "runs": 8,
+   "intensity": "med",
+   "background": true,
+   "probe_seconds": 40,
+   "trunk_mode": "droptail",
+   "victim_defense": "none"
+  },
+  {
+   "tag": "def_vshape",
+   "runs": 10,
+   "intensity": "med",
+   "victim_defense": "shape",
+   "probe_seconds": 40,
+   "trunk_mode": "droptail"
+  },
+  {
+   "tag": "def_vpad",
+   "runs": 10,
+   "intensity": "med",
+   "victim_defense": "pad",
+   "probe_seconds": 40,
+   "trunk_mode": "droptail"
+  },
+  {
+   "tag": "def_tenant",
+   "runs": 10,
+   "intensity": "med",
+   "trunk_mode": "tenant",
+   "probe_seconds": 40,
+   "victim_defense": "none"
+  }
+ ],
+ "defense_cost": true,
+ "cost_modes": "none,switch-tenant,victim-shape,victim-pad",
+ "renew_days": 5
+}

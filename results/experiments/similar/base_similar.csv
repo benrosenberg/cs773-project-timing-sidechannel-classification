@@ -1,0 +1,5 @@
+group,members,win_acc,chance
+bulk-like,bulk_transfer / storage_replication / periodic_checkpoint,1.0,0.3333333333333333
+constant-rate,video_streaming / voip,1.0,0.5
+synchronised ML,ml_allreduce / parameter_server / mapreduce_shuffle,1.0,0.3333333333333333
+request/response,web_serving / database_queries / log_aggregation,1.0,0.3333333333333333

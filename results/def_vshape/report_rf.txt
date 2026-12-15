@@ -1,0 +1,42 @@
+# rf, 5-fold StratifiedGroupKFold by run, window=10.0s
+# window accuracy 0.7280, run-vote accuracy 0.7667
+
+                     precision    recall  f1-score   support
+
+      bulk_transfer      0.508     0.493     0.500        67
+   database_queries      1.000     1.000     1.000        61
+               idle      0.678     0.645     0.661        62
+    log_aggregation      0.375     0.369     0.372        65
+  mapreduce_shuffle      1.000     1.000     1.000        65
+       ml_allreduce      0.985     1.000     0.992        64
+   parameter_server      1.000     0.984     0.992        64
+periodic_checkpoint      0.514     0.529     0.522        68
+storage_replication      1.000     1.000     1.000        66
+    video_streaming      0.517     0.476     0.496        63
+               voip      0.550     0.524     0.537        63
+        web_serving      0.618     0.734     0.671        64
+
+           accuracy                          0.728       772
+          macro avg      0.729     0.730     0.729       772
+       weighted avg      0.727     0.728     0.727       772
+
+
+# run-level (majority vote)
+                     precision    recall  f1-score   support
+
+      bulk_transfer      0.556     0.500     0.526        10
+   database_queries      1.000     1.000     1.000        10
+               idle      0.667     0.600     0.632        10
+    log_aggregation      0.500     0.400     0.444        10
+  mapreduce_shuffle      1.000     1.000     1.000        10
+       ml_allreduce      1.000     1.000     1.000        10
+   parameter_server      1.000     1.000     1.000        10
+periodic_checkpoint      0.545     0.600     0.571        10
+storage_replication      1.000     1.000     1.000        10
+    video_streaming      0.500     0.500     0.500        10
+               voip      0.778     0.700     0.737        10
+        web_serving      0.643     0.900     0.750        10
+
+           accuracy                          0.767       120
+          macro avg      0.766     0.767     0.763       120
+       weighted avg      0.766     0.767     0.763       120

@@ -1,0 +1,8 @@
+node,role,rack,site,cores,ram_GB,disk_GB,image,mgmt_ip,ssh
+sw-a,switch,A,SEAT,2,8,10,default_ubuntu_22,2001:400:a100:3080:f816:3eff:fe3d:c55b,ssh -i /home/fabric/work/fabric_config/slice_key -F /home/fabric/work/fabric_config/ssh_config ubuntu@2001:400:a100:3080:f816:3eff:fe3d:c55b
+sw-b,switch,B,SEAT,2,8,10,default_ubuntu_22,2001:400:a100:3080:f816:3eff:fe96:f377,ssh -i /home/fabric/work/fabric_config/slice_key -F /home/fabric/work/fabric_config/ssh_config ubuntu@2001:400:a100:3080:f816:3eff:fe96:f377
+victim,victim,A,SEAT,2,8,10,default_ubuntu_22,2001:400:a100:3080:f816:3eff:fe0b:5d3,ssh -i /home/fabric/work/fabric_config/slice_key -F /home/fabric/work/fabric_config/ssh_config ubuntu@2001:400:a100:3080:f816:3eff:fe0b:5d3
+worker1,worker,B,SEAT,2,8,10,default_ubuntu_22,2001:400:a100:3080:f816:3eff:febf:f020,ssh -i /home/fabric/work/fabric_config/slice_key -F /home/fabric/work/fabric_config/ssh_config ubuntu@2001:400:a100:3080:f816:3eff:febf:f020
+worker2,worker,B,SEAT,2,8,10,default_ubuntu_22,2001:400:a100:3080:f816:3eff:feab:a1e1,ssh -i /home/fabric/work/fabric_config/slice_key -F /home/fabric/work/fabric_config/ssh_config ubuntu@2001:400:a100:3080:f816:3eff:feab:a1e1
+observer1,observer,A,SEAT,2,8,10,default_ubuntu_22,2001:400:a100:3080:f816:3eff:fefe:4c04,ssh -i /home/fabric/work/fabric_config/slice_key -F /home/fabric/work/fabric_config/ssh_config ubuntu@2001:400:a100:3080:f816:3eff:fefe:4c04
+observer2,observer,B,SEAT,2,8,10,default_ubuntu_22,2001:400:a100:3080:f816:3eff:fe15:542d,ssh -i /home/fabric/work/fabric_config/slice_key -F /home/fabric/work/fabric_config/ssh_config ubuntu@2001:400:a100:3080:f816:3eff:fe15:542d

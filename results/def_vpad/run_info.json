@@ -1,0 +1,21 @@
+{
+ "tag": "def_vpad",
+ "win": 10.0,
+ "step": 5.0,
+ "n_windows": 774,
+ "n_runs": 120,
+ "classes": [
+  "bulk_transfer",
+  "database_queries",
+  "idle",
+  "log_aggregation",
+  "mapreduce_shuffle",
+  "ml_allreduce",
+  "parameter_server",
+  "periodic_checkpoint",
+  "storage_replication",
+  "video_streaming",
+  "voip",
+  "web_serving"
+ ]
+}

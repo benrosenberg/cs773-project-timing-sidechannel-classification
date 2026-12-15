@@ -1,0 +1,18 @@
+                     precision    recall  f1-score   support
+
+      bulk_transfer      0.000     0.000     0.000        52
+   database_queries      0.000     0.000     0.000        49
+               idle      0.256     1.000     0.408        52
+    log_aggregation      0.000     0.000     0.000        51
+  mapreduce_shuffle      1.000     0.120     0.214        50
+       ml_allreduce      0.000     0.000     0.000        51
+   parameter_server      0.000     0.000     0.000        53
+periodic_checkpoint      0.000     0.000     0.000        52
+storage_replication      0.000     0.000     0.000        51
+    video_streaming      0.000     0.000     0.000        51
+               voip      0.086     0.145     0.108        55
+        web_serving      0.000     0.000     0.000        50
+
+           accuracy                          0.107       617
+          macro avg      0.112     0.105     0.061       617
+       weighted avg      0.110     0.107     0.061       617

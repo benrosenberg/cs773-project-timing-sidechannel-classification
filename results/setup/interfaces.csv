@@ -1,0 +1,13 @@
+network,type,node,device,ip,mac
+net-trunk,L2Bridge,sw-a,enp8s0,10.100.0.1/24,1E:58:7E:D8:F3:40
+net-trunk,L2Bridge,sw-b,enp8s0,10.100.0.2/24,1A:41:82:A0:BC:BF
+net-victim,L2Bridge,victim,enp7s0,10.1.1.2/24,22:17:12:38:2B:31
+net-victim,L2Bridge,sw-a,enp7s0,10.1.1.1/24,1E:04:D4:9D:FD:A5
+net-obs1,L2Bridge,observer1,enp7s0,10.1.2.2/24,16:40:06:52:35:03
+net-obs1,L2Bridge,sw-a,enp9s0,10.1.2.1/24,1E:AE:12:69:4F:0C
+net-w1,L2Bridge,worker1,enp7s0,10.2.1.2/24,22:54:38:6D:61:CE
+net-w1,L2Bridge,sw-b,enp7s0,10.2.1.1/24,1A:36:D9:20:3F:5A
+net-w2,L2Bridge,worker2,enp7s0,10.2.2.2/24,22:5D:9D:F0:8D:BF
+net-w2,L2Bridge,sw-b,enp9s0,10.2.2.1/24,1E:5A:4D:4B:B9:97
+net-obs2,L2Bridge,observer2,enp7s0,10.2.3.2/24,16:A0:FC:F7:3F:A4
+net-obs2,L2Bridge,sw-b,enp10s0,10.2.3.1/24,1E:9E:3D:5B:42:1E

@@ -1,0 +1,1942 @@
+User: benjaminrosenberg42@gmail.com bastion key is valid!
+Configuration is valid
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-17 21:03:29 +0000
+
+===== phase 1/7: base =====
+[victim-defense] mode=none
+[collect] preflight probe: [probe] sent 993, echoed 993, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 240 runs to do (0 already done) -> /home/fabric/work/fabric-sidechannel/data/base
+[collect] estimated time: 4.1 h
+[1/240] parameter_server_003 intensity=med bg=-
+User: benjaminrosenberg42@gmail.com bastion key is valid!
+Configuration is valid
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-17 21:29:01 +0000
+
+===== phase 1/7: base =====
+[victim-defense] mode=none
+[collect] preflight probe: [probe] sent 1039, echoed 1039, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 240 runs to do (0 already done) -> /home/fabric/work/fabric-sidechannel/data/base
+[collect] estimated time: 4.1 h
+[1/240] parameter_server_003 intensity=med bg=-
+   done in 54s  sent=19775 echoed=19775
+[2/240] periodic_checkpoint_008 intensity=med bg=-
+   done in 55s  sent=19724 echoed=19722
+[3/240] bulk_transfer_015 intensity=med bg=-
+   done in 52s  sent=20014 echoed=20011
+[4/240] log_aggregation_011 intensity=med bg=-
+   done in 54s  sent=20140 echoed=20140
+[5/240] ml_allreduce_007 intensity=med bg=-
+   done in 52s  sent=19972 echoed=19969
+[6/240] voip_012 intensity=med bg=-
+   done in 50s  sent=19997 echoed=19997
+[7/240] video_streaming_010 intensity=med bg=-
+   done in 54s  sent=19789 echoed=19789
+[8/240] parameter_server_001 intensity=med bg=-
+   done in 54s  sent=20031 echoed=20029
+[9/240] log_aggregation_009 intensity=med bg=-
+   done in 54s  sent=19949 echoed=19949
+[10/240] web_serving_013 intensity=med bg=-
+   done in 50s  sent=19661 echoed=19661
+[11/240] log_aggregation_007 intensity=med bg=-
+   done in 54s  sent=20259 echoed=20259
+[12/240] periodic_checkpoint_017 intensity=med bg=-
+   done in 54s  sent=19761 echoed=19761
+[13/240] ml_allreduce_002 intensity=med bg=-
+   done in 52s  sent=20142 echoed=20142
+[14/240] voip_003 intensity=med bg=-
+   done in 50s  sent=19906 echoed=19906
+[15/240] mapreduce_shuffle_019 intensity=med bg=-
+   done in 48s  sent=20069 echoed=20068
+[16/240] parameter_server_011 intensity=med bg=-
+   done in 54s  sent=19940 echoed=19933
+[17/240] storage_replication_015 intensity=med bg=-
+   done in 52s  sent=19884 echoed=19877
+[18/240] video_streaming_000 intensity=med bg=-
+   done in 54s  sent=19974 echoed=19974
+[19/240] voip_018 intensity=med bg=-
+   done in 50s  sent=19738 echoed=19738
+[20/240] idle_009 intensity=med bg=-
+   done in 47s  sent=19861 echoed=19861
+[21/240] idle_000 intensity=med bg=-
+   done in 47s  sent=19928 echoed=19928
+[22/240] storage_replication_012 intensity=med bg=-
+   done in 52s  sent=19974 echoed=19972
+[23/240] periodic_checkpoint_016 intensity=med bg=-
+   done in 54s  sent=19904 echoed=19903
+[24/240] database_queries_002 intensity=med bg=-
+   done in 50s  sent=19904 echoed=19904
+[25/240] voip_017 intensity=med bg=-
+   done in 50s  sent=19875 echoed=19875
+[26/240] voip_000 intensity=med bg=-
+   done in 50s  sent=20315 echoed=20315
+[27/240] database_queries_018 intensity=med bg=-
+   done in 50s  sent=20076 echoed=20076
+[28/240] database_queries_011 intensity=med bg=-
+   done in 50s  sent=19984 echoed=19984
+[29/240] ml_allreduce_011 intensity=med bg=-
+   done in 51s  sent=20061 echoed=20060
+[30/240] periodic_checkpoint_019 intensity=med bg=-
+   done in 54s  sent=19988 echoed=19988
+[31/240] database_queries_012 intensity=med bg=-
+   done in 50s  sent=20016 echoed=20016
+[32/240] mapreduce_shuffle_009 intensity=med bg=-
+   done in 51s  sent=20131 echoed=20129
+[33/240] ml_allreduce_018 intensity=med bg=-
+   done in 52s  sent=19959 echoed=19957
+[34/240] mapreduce_shuffle_007 intensity=med bg=-
+   done in 52s  sent=20056 echoed=20051
+[35/240] bulk_transfer_013 intensity=med bg=-
+   done in 52s  sent=20415 echoed=20414
+[36/240] storage_replication_010 intensity=med bg=-
+   done in 52s  sent=19943 echoed=19942
+[37/240] periodic_checkpoint_018 intensity=med bg=-
+   done in 55s  sent=20007 echoed=20002
+[38/240] storage_replication_002 intensity=med bg=-
+   done in 52s  sent=19997 echoed=19996
+[39/240] database_queries_006 intensity=med bg=-
+   done in 50s  sent=19777 echoed=19777
+[40/240] bulk_transfer_012 intensity=med bg=-
+   done in 51s  sent=19982 echoed=19980
+[41/240] storage_replication_017 intensity=med bg=-
+   done in 52s  sent=19912 echoed=19911
+[42/240] periodic_checkpoint_001 intensity=med bg=-
+   done in 54s  sent=20138 echoed=20135
+[43/240] idle_003 intensity=med bg=-
+   done in 48s  sent=19804 echoed=19804
+[44/240] bulk_transfer_019 intensity=med bg=-
+   done in 52s  sent=20024 echoed=20016
+[45/240] log_aggregation_003 intensity=med bg=-
+   done in 54s  sent=19997 echoed=19997
+[46/240] ml_allreduce_004 intensity=med bg=-
+   done in 52s  sent=20104 echoed=20103
+[47/240] log_aggregation_012 intensity=med bg=-
+   done in 54s  sent=20003 echoed=20003
+[48/240] web_serving_007 intensity=med bg=-
+   done in 50s  sent=20128 echoed=20127
+[49/240] periodic_checkpoint_000 intensity=med bg=-
+   done in 55s  sent=20072 echoed=20072
+[50/240] web_serving_003 intensity=med bg=-
+   done in 50s  sent=20004 echoed=20004
+[51/240] database_queries_003 intensity=med bg=-
+   done in 50s  sent=20005 echoed=20005
+[52/240] database_queries_016 intensity=med bg=-
+   done in 50s  sent=19957 echoed=19957
+[53/240] storage_replication_007 intensity=med bg=-
+   done in 52s  sent=19924 echoed=19921
+[54/240] mapreduce_shuffle_006 intensity=med bg=-
+   done in 51s  sent=20147 echoed=20145
+[55/240] bulk_transfer_017 intensity=med bg=-
+   done in 52s  sent=20012 echoed=20007
+[56/240] database_queries_007 intensity=med bg=-
+   done in 50s  sent=19835 echoed=19835
+[57/240] mapreduce_shuffle_008 intensity=med bg=-
+   done in 48s  sent=20319 echoed=20319
+[58/240] periodic_checkpoint_013 intensity=med bg=-
+   done in 54s  sent=20000 echoed=19991
+[59/240] storage_replication_018 intensity=med bg=-
+   done in 52s  sent=20126 echoed=20126
+[60/240] web_serving_000 intensity=med bg=-
+   done in 50s  sent=20094 echoed=20094
+[61/240] ml_allreduce_001 intensity=med bg=-
+   done in 51s  sent=20064 echoed=20055
+[62/240] database_queries_009 intensity=med bg=-
+   done in 50s  sent=20143 echoed=20143
+[63/240] bulk_transfer_018 intensity=med bg=-
+   done in 52s  sent=19943 echoed=19935
+[64/240] mapreduce_shuffle_012 intensity=med bg=-
+   done in 50s  sent=20055 echoed=20055
+[65/240] parameter_server_014 intensity=med bg=-
+   done in 54s  sent=20018 echoed=20018
+[66/240] bulk_transfer_014 intensity=med bg=-
+   done in 52s  sent=19928 echoed=19928
+[67/240] idle_002 intensity=med bg=-
+   done in 48s  sent=20125 echoed=20125
+[68/240] periodic_checkpoint_011 intensity=med bg=-
+   done in 54s  sent=20008 echoed=20005
+[69/240] periodic_checkpoint_015 intensity=med bg=-
+   done in 54s  sent=19932 echoed=19925
+[70/240] bulk_transfer_001 intensity=med bg=-
+   done in 52s  sent=19945 echoed=19943
+[71/240] video_streaming_017 intensity=med bg=-
+   done in 54s  sent=19779 echoed=19779
+[72/240] voip_019 intensity=med bg=-
+   done in 50s  sent=19849 echoed=19849
+[73/240] bulk_transfer_010 intensity=med bg=-
+   done in 52s  sent=19854 echoed=19850
+[74/240] bulk_transfer_009 intensity=med bg=-
+   done in 52s  sent=19952 echoed=19951
+[75/240] bulk_transfer_004 intensity=med bg=-
+   done in 52s  sent=19675 echoed=19673
+[76/240] periodic_checkpoint_012 intensity=med bg=-
+   done in 55s  sent=20199 echoed=20195
+[77/240] database_queries_000 intensity=med bg=-
+   done in 50s  sent=19965 echoed=19965
+[78/240] parameter_server_019 intensity=med bg=-
+   done in 54s  sent=20096 echoed=20096
+[79/240] periodic_checkpoint_003 intensity=med bg=-
+   done in 55s  sent=19966 echoed=19966
+[80/240] voip_001 intensity=med bg=-
+   done in 50s  sent=19948 echoed=19948
+[81/240] voip_002 intensity=med bg=-
+   done in 50s  sent=20090 echoed=20090
+[82/240] log_aggregation_000 intensity=med bg=-
+   done in 54s  sent=20109 echoed=20109
+[83/240] storage_replication_009 intensity=med bg=-
+   done in 52s  sent=20153 echoed=20152
+[84/240] periodic_checkpoint_009 intensity=med bg=-
+   done in 54s  sent=19895 echoed=19894
+[85/240] parameter_server_012 intensity=med bg=-
+   done in 54s  sent=19884 echoed=19884
+[86/240] web_serving_016 intensity=med bg=-
+   done in 50s  sent=19900 echoed=19900
+[87/240] voip_009 intensity=med bg=-
+   done in 50s  sent=20092 echoed=20092
+[88/240] video_streaming_002 intensity=med bg=-
+   done in 54s  sent=19888 echoed=19888
+[89/240] storage_replication_000 intensity=med bg=-
+   done in 52s  sent=19998 echoed=19998
+[90/240] web_serving_019 intensity=med bg=-
+   done in 50s  sent=20017 echoed=20017
+[91/240] web_serving_009 intensity=med bg=-
+   done in 50s  sent=19971 echoed=19971
+[92/240] storage_replication_011 intensity=med bg=-
+   done in 52s  sent=19947 echoed=19943
+[93/240] ml_allreduce_019 intensity=med bg=-
+   done in 53s  sent=19832 echoed=19828
+[94/240] mapreduce_shuffle_014 intensity=med bg=-
+   done in 52s  sent=20117 echoed=20117
+[95/240] idle_004 intensity=med bg=-
+   done in 47s  sent=19837 echoed=19837
+[96/240] video_streaming_005 intensity=med bg=-
+   done in 54s  sent=19986 echoed=19986
+[97/240] mapreduce_shuffle_017 intensity=med bg=-
+   done in 49s  sent=19851 echoed=19850
+[98/240] video_streaming_012 intensity=med bg=-
+   done in 54s  sent=20134 echoed=20134
+[99/240] web_serving_004 intensity=med bg=-
+   done in 50s  sent=19798 echoed=19798
+[100/240] log_aggregation_016 intensity=med bg=-
+   done in 54s  sent=19666 echoed=19666
+[101/240] mapreduce_shuffle_018 intensity=med bg=-
+   done in 50s  sent=20006 echoed=20005
+[102/240] log_aggregation_005 intensity=med bg=-
+   done in 54s  sent=19957 echoed=19957
+[103/240] video_streaming_006 intensity=med bg=-
+   done in 54s  sent=20254 echoed=20254
+[104/240] web_serving_001 intensity=med bg=-
+   done in 50s  sent=19994 echoed=19994
+[105/240] voip_008 intensity=med bg=-
+   done in 50s  sent=20035 echoed=20035
+[106/240] video_streaming_014 intensity=med bg=-
+   done in 54s  sent=19947 echoed=19947
+[107/240] storage_replication_006 intensity=med bg=-
+   done in 52s  sent=19870 echoed=19866
+[108/240] web_serving_011 intensity=med bg=-
+   done in 50s  sent=20098 echoed=20098
+[109/240] storage_replication_019 intensity=med bg=-
+   done in 52s  sent=19895 echoed=19894
+[110/240] web_serving_006 intensity=med bg=-
+   done in 50s  sent=20081 echoed=20081
+[111/240] idle_014 intensity=med bg=-
+   done in 47s  sent=20213 echoed=20213
+[112/240] log_aggregation_002 intensity=med bg=-
+   done in 54s  sent=19898 echoed=19898
+[113/240] idle_013 intensity=med bg=-
+   done in 48s  sent=20043 echoed=20043
+[114/240] mapreduce_shuffle_003 intensity=med bg=-
+   done in 50s  sent=19904 echoed=19904
+[115/240] ml_allreduce_013 intensity=med bg=-
+   done in 52s  sent=20110 echoed=20109
+[116/240] ml_allreduce_005 intensity=med bg=-
+   done in 53s  sent=19806 echoed=19802
+[117/240] ml_allreduce_009 intensity=med bg=-
+   done in 53s  sent=20002 echoed=20002
+[118/240] parameter_server_017 intensity=med bg=-
+   done in 54s  sent=20006 echoed=20006
+[119/240] video_streaming_009 intensity=med bg=-
+   done in 54s  sent=19917 echoed=19917
+[120/240] storage_replication_014 intensity=med bg=-
+   done in 52s  sent=19718 echoed=19714
+[121/240] mapreduce_shuffle_013 intensity=med bg=-
+   done in 48s  sent=19952 echoed=19951
+[122/240] idle_005 intensity=med bg=-
+   done in 47s  sent=20249 echoed=20249
+[123/240] web_serving_010 intensity=med bg=-
+   done in 50s  sent=19966 echoed=19966
+[124/240] database_queries_004 intensity=med bg=-
+   done in 50s  sent=19830 echoed=19830
+[125/240] idle_019 intensity=med bg=-
+   done in 47s  sent=20133 echoed=20133
+[126/240] ml_allreduce_016 intensity=med bg=-
+   done in 51s  sent=19989 echoed=19988
+[127/240] idle_018 intensity=med bg=-
+   done in 47s  sent=19969 echoed=19969
+[128/240] database_queries_010 intensity=med bg=-
+   done in 50s  sent=19901 echoed=19901
+[129/240] voip_006 intensity=med bg=-
+   done in 50s  sent=19910 echoed=19910
+[130/240] mapreduce_shuffle_016 intensity=med bg=-
+   done in 51s  sent=19931 echoed=19929
+[131/240] idle_010 intensity=med bg=-
+   done in 48s  sent=20029 echoed=20029
+[132/240] video_streaming_011 intensity=med bg=-
+   done in 54s  sent=20098 echoed=20098
+[133/240] bulk_transfer_003 intensity=med bg=-
+   done in 52s  sent=19895 echoed=19891
+[134/240] storage_replication_008 intensity=med bg=-
+   done in 52s  sent=20103 echoed=20101
+[135/240] log_aggregation_010 intensity=med bg=-
+   done in 54s  sent=19856 echoed=19856
+[136/240] parameter_server_016 intensity=med bg=-
+   done in 54s  sent=19972 echoed=19965
+[137/240] video_streaming_003 intensity=med bg=-
+   done in 54s  sent=20372 echoed=20372
+[138/240] mapreduce_shuffle_004 intensity=med bg=-
+   done in 49s  sent=20063 echoed=20063
+[139/240] web_serving_018 intensity=med bg=-
+   done in 50s  sent=20138 echoed=20138
+[140/240] bulk_transfer_011 intensity=med bg=-
+   done in 52s  sent=20145 echoed=20142
+[141/240] idle_008 intensity=med bg=-
+   done in 47s  sent=20344 echoed=20344
+[142/240] voip_013 intensity=med bg=-
+   done in 50s  sent=19710 echoed=19710
+[143/240] parameter_server_005 intensity=med bg=-
+   done in 54s  sent=19869 echoed=19869
+[144/240] database_queries_014 intensity=med bg=-
+   done in 50s  sent=20117 echoed=20117
+[145/240] log_aggregation_014 intensity=med bg=-
+   done in 54s  sent=19969 echoed=19969
+[146/240] parameter_server_013 intensity=med bg=-
+   done in 54s  sent=19947 echoed=19942
+[147/240] video_streaming_001 intensity=med bg=-
+   done in 54s  sent=19764 echoed=19764
+[148/240] periodic_checkpoint_007 intensity=med bg=-
+   done in 54s  sent=20207 echoed=20207
+[149/240] parameter_server_010 intensity=med bg=-
+   done in 54s  sent=19869 echoed=19869
+[150/240] voip_010 intensity=med bg=-
+   done in 50s  sent=19994 echoed=19994
+[151/240] periodic_checkpoint_002 intensity=med bg=-
+   done in 54s  sent=19835 echoed=19831
+[152/240] database_queries_015 intensity=med bg=-
+   done in 50s  sent=20143 echoed=20143
+[153/240] mapreduce_shuffle_000 intensity=med bg=-
+   done in 48s  sent=19938 echoed=19938
+[154/240] database_queries_013 intensity=med bg=-
+   done in 50s  sent=19881 echoed=19881
+[155/240] video_streaming_004 intensity=med bg=-
+   done in 54s  sent=20221 echoed=20221
+[156/240] log_aggregation_019 intensity=med bg=-
+   done in 54s  sent=19955 echoed=19955
+[157/240] ml_allreduce_003 intensity=med bg=-
+   done in 52s  sent=19953 echoed=19937
+[158/240] web_serving_002 intensity=med bg=-
+   done in 50s  sent=19928 echoed=19928
+[159/240] parameter_server_002 intensity=med bg=-
+   done in 54s  sent=20128 echoed=20125
+[160/240] bulk_transfer_008 intensity=med bg=-
+   done in 52s  sent=19793 echoed=19789
+[161/240] log_aggregation_017 intensity=med bg=-
+   done in 54s  sent=20268 echoed=20268
+[162/240] ml_allreduce_000 intensity=med bg=-
+   done in 52s  sent=19676 echoed=19675
+[163/240] log_aggregation_008 intensity=med bg=-
+   done in 54s  sent=20089 echoed=20089
+[164/240] parameter_server_007 intensity=med bg=-
+   done in 54s  sent=19891 echoed=19889
+[165/240] mapreduce_shuffle_010 intensity=med bg=-
+   done in 50s  sent=19714 echoed=19711
+[166/240] web_serving_012 intensity=med bg=-
+   done in 50s  sent=19984 echoed=19984
+[167/240] web_serving_017 intensity=med bg=-
+   done in 50s  sent=19921 echoed=19921
+[168/240] video_streaming_008 intensity=med bg=-
+   done in 54s  sent=20258 echoed=20258
+[169/240] parameter_server_009 intensity=med bg=-
+   done in 54s  sent=20090 echoed=20087
+[170/240] idle_017 intensity=med bg=-
+   done in 48s  sent=20271 echoed=20271
+[171/240] parameter_server_008 intensity=med bg=-
+   done in 54s  sent=19763 echoed=19758
+[172/240] database_queries_005 intensity=med bg=-
+   done in 50s  sent=20027 echoed=20027
+[173/240] idle_012 intensity=med bg=-
+   done in 47s  sent=20057 echoed=20057
+[174/240] web_serving_015 intensity=med bg=-
+   done in 50s  sent=20046 echoed=20046
+[175/240] log_aggregation_001 intensity=med bg=-
+   done in 54s  sent=20071 echoed=20071
+[176/240] video_streaming_007 intensity=med bg=-
+   done in 54s  sent=20072 echoed=20072
+[177/240] periodic_checkpoint_005 intensity=med bg=-
+   done in 54s  sent=20032 echoed=20031
+[178/240] log_aggregation_004 intensity=med bg=-
+   done in 54s  sent=19915 echoed=19915
+[179/240] mapreduce_shuffle_002 intensity=med bg=-
+   done in 49s  sent=20053 echoed=20053
+[180/240] ml_allreduce_006 intensity=med bg=-
+   done in 52s  sent=20262 echoed=20260
+[181/240] storage_replication_003 intensity=med bg=-
+   done in 52s  sent=19954 echoed=19954
+[182/240] web_serving_014 intensity=med bg=-
+   done in 50s  sent=20055 echoed=20055
+[183/240] ml_allreduce_017 intensity=med bg=-
+   done in 52s  sent=20148 echoed=20147
+[184/240] voip_011 intensity=med bg=-
+   done in 50s  sent=20036 echoed=20036
+[185/240] log_aggregation_013 intensity=med bg=-
+   done in 54s  sent=19932 echoed=19932
+[186/240] voip_007 intensity=med bg=-
+   done in 50s  sent=19960 echoed=19960
+[187/240] database_queries_008 intensity=med bg=-
+   done in 50s  sent=19958 echoed=19958
+[188/240] video_streaming_019 intensity=med bg=-
+   done in 54s  sent=19858 echoed=19858
+[189/240] mapreduce_shuffle_001 intensity=med bg=-
+   done in 50s  sent=20181 echoed=20178
+[190/240] idle_011 intensity=med bg=-
+   done in 47s  sent=20066 echoed=20066
+[191/240] ml_allreduce_012 intensity=med bg=-
+   done in 52s  sent=20132 echoed=20132
+[192/240] video_streaming_016 intensity=med bg=-
+   done in 54s  sent=19964 echoed=19964
+[193/240] parameter_server_015 intensity=med bg=-
+   done in 54s  sent=20016 echoed=20016
+[194/240] storage_replication_004 intensity=med bg=-
+   done in 52s  sent=19920 echoed=19918
+[195/240] voip_005 intensity=med bg=-
+   done in 50s  sent=20144 echoed=20144
+[196/240] ml_allreduce_008 intensity=med bg=-
+   done in 52s  sent=19724 echoed=19723
+[197/240] video_streaming_015 intensity=med bg=-
+   done in 54s  sent=20044 echoed=20044
+[198/240] log_aggregation_015 intensity=med bg=-
+   done in 54s  sent=19909 echoed=19909
+[199/240] idle_006 intensity=med bg=-
+   done in 47s  sent=19904 echoed=19904
+[200/240] bulk_transfer_002 intensity=med bg=-
+   done in 52s  sent=19849 echoed=19847
+[201/240] parameter_server_018 intensity=med bg=-
+   done in 54s  sent=20076 echoed=20076
+[202/240] idle_007 intensity=med bg=-
+   done in 48s  sent=20002 echoed=20002
+[203/240] bulk_transfer_006 intensity=med bg=-
+   done in 52s  sent=20008 echoed=20000
+[204/240] bulk_transfer_005 intensity=med bg=-
+   done in 52s  sent=20018 echoed=20013
+[205/240] idle_001 intensity=med bg=-
+   done in 48s  sent=19701 echoed=19701
+[206/240] database_queries_001 intensity=med bg=-
+   done in 50s  sent=20117 echoed=20117
+[207/240] periodic_checkpoint_006 intensity=med bg=-
+   done in 54s  sent=19712 echoed=19712
+[208/240] mapreduce_shuffle_011 intensity=med bg=-
+   done in 48s  sent=20147 echoed=20147
+[209/240] video_streaming_018 intensity=med bg=-
+   done in 54s  sent=20119 echoed=20119
+[210/240] idle_016 intensity=med bg=-
+   done in 48s  sent=19994 echoed=19994
+[211/240] voip_004 intensity=med bg=-
+   done in 50s  sent=20162 echoed=20162
+[212/240] web_serving_008 intensity=med bg=-
+   done in 50s  sent=20171 echoed=20171
+[213/240] ml_allreduce_014 intensity=med bg=-
+   done in 52s  sent=19904 echoed=19903
+[214/240] log_aggregation_018 intensity=med bg=-
+   done in 54s  sent=19932 echoed=19932
+[215/240] bulk_transfer_000 intensity=med bg=-
+   done in 52s  sent=19869 echoed=19869
+[216/240] voip_016 intensity=med bg=-
+   done in 50s  sent=20084 echoed=20084
+[217/240] idle_015 intensity=med bg=-
+   done in 48s  sent=19714 echoed=19714
+[218/240] mapreduce_shuffle_015 intensity=med bg=-
+   done in 51s  sent=20056 echoed=20056
+[219/240] ml_allreduce_010 intensity=med bg=-
+   done in 52s  sent=20089 echoed=20088
+[220/240] database_queries_019 intensity=med bg=-
+   done in 50s  sent=19861 echoed=19861
+[221/240] storage_replication_013 intensity=med bg=-
+   done in 52s  sent=19963 echoed=19962
+[222/240] bulk_transfer_007 intensity=med bg=-
+   done in 52s  sent=19876 echoed=19874
+[223/240] parameter_server_004 intensity=med bg=-
+   done in 54s  sent=20259 echoed=20254
+[224/240] periodic_checkpoint_004 intensity=med bg=-
+   done in 54s  sent=19922 echoed=19921
+[225/240] video_streaming_013 intensity=med bg=-
+   done in 54s  sent=19852 echoed=19852
+[226/240] storage_replication_001 intensity=med bg=-
+   done in 52s  sent=19665 echoed=19664
+[227/240] database_queries_017 intensity=med bg=-
+   done in 50s  sent=19962 echoed=19962
+[228/240] log_aggregation_006 intensity=med bg=-
+   done in 54s  sent=19941 echoed=19941
+[229/240] parameter_server_000 intensity=med bg=-
+   done in 54s  sent=19889 echoed=19886
+[230/240] ml_allreduce_015 intensity=med bg=-
+   done in 50s  sent=19990 echoed=19987
+[231/240] voip_014 intensity=med bg=-
+   done in 50s  sent=20014 echoed=20014
+[232/240] parameter_server_006 intensity=med bg=-
+   done in 54s  sent=20009 echoed=20002
+[233/240] periodic_checkpoint_010 intensity=med bg=-
+   done in 54s  sent=19925 echoed=19925
+[234/240] web_serving_005 intensity=med bg=-
+   done in 50s  sent=20128 echoed=20128
+[235/240] bulk_transfer_016 intensity=med bg=-
+   done in 52s  sent=20011 echoed=20005
+[236/240] voip_015 intensity=med bg=-
+   done in 50s  sent=19965 echoed=19965
+[237/240] storage_replication_005 intensity=med bg=-
+   done in 52s  sent=20217 echoed=20214
+[238/240] storage_replication_016 intensity=med bg=-
+   done in 52s  sent=19865 echoed=19864
+[239/240] mapreduce_shuffle_005 intensity=med bg=-
+   done in 52s  sent=19900 echoed=19898
+[240/240] periodic_checkpoint_014 intensity=med bg=-
+   done in 54s  sent=20127 echoed=20126
+[collect] finished
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 01:04:06 +0000
+
+===== phase 2/7: int_low =====
+[victim-defense] mode=none
+[collect] preflight probe: [probe] sent 1022, echoed 1022, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 96 runs to do (0 already done) -> /home/fabric/work/fabric-sidechannel/data/int_low
+[collect] estimated time: 1.7 h
+[1/96] mapreduce_shuffle_005 intensity=low bg=-
+   done in 48s  sent=20243 echoed=20237
+[2/96] web_serving_006 intensity=low bg=-
+   done in 50s  sent=20015 echoed=20015
+[3/96] periodic_checkpoint_002 intensity=low bg=-
+   done in 54s  sent=20163 echoed=20163
+[4/96] parameter_server_003 intensity=low bg=-
+   done in 54s  sent=19975 echoed=19972
+[5/96] bulk_transfer_004 intensity=low bg=-
+   done in 54s  sent=20128 echoed=20128
+[6/96] database_queries_001 intensity=low bg=-
+   done in 50s  sent=19809 echoed=19809
+[7/96] video_streaming_000 intensity=low bg=-
+   done in 54s  sent=19810 echoed=19810
+[8/96] periodic_checkpoint_001 intensity=low bg=-
+   done in 54s  sent=19884 echoed=19883
+[9/96] voip_006 intensity=low bg=-
+   done in 50s  sent=20020 echoed=20020
+[10/96] parameter_server_004 intensity=low bg=-
+   done in 54s  sent=20100 echoed=20099
+[11/96] mapreduce_shuffle_000 intensity=low bg=-
+   done in 52s  sent=20163 echoed=20163
+[12/96] ml_allreduce_005 intensity=low bg=-
+   done in 51s  sent=19859 echoed=19855
+[13/96] idle_005 intensity=low bg=-
+   done in 47s  sent=20294 echoed=20294
+[14/96] ml_allreduce_007 intensity=low bg=-
+   done in 52s  sent=19971 echoed=19967
+[15/96] web_serving_000 intensity=low bg=-
+   done in 50s  sent=20182 echoed=20182
+[16/96] log_aggregation_000 intensity=low bg=-
+   done in 54s  sent=19931 echoed=19931
+[17/96] parameter_server_005 intensity=low bg=-
+   done in 54s  sent=20138 echoed=20138
+[18/96] log_aggregation_007 intensity=low bg=-
+   done in 54s  sent=19999 echoed=19999
+[19/96] video_streaming_004 intensity=low bg=-
+   done in 54s  sent=20100 echoed=20100
+[20/96] idle_007 intensity=low bg=-
+   done in 48s  sent=20304 echoed=20304
+[21/96] ml_allreduce_004 intensity=low bg=-
+   done in 52s  sent=20211 echoed=20211
+[22/96] bulk_transfer_005 intensity=low bg=-
+   done in 54s  sent=20043 echoed=20043
+[23/96] log_aggregation_001 intensity=low bg=-
+   done in 54s  sent=19888 echoed=19888
+[24/96] voip_002 intensity=low bg=-
+   done in 50s  sent=19964 echoed=19964
+[25/96] database_queries_004 intensity=low bg=-
+   done in 50s  sent=19937 echoed=19937
+[26/96] video_streaming_007 intensity=low bg=-
+   done in 54s  sent=20155 echoed=20155
+[27/96] ml_allreduce_006 intensity=low bg=-
+   done in 50s  sent=19900 echoed=19898
+[28/96] idle_003 intensity=low bg=-
+   done in 47s  sent=20101 echoed=20101
+[29/96] storage_replication_001 intensity=low bg=-
+   done in 50s  sent=19948 echoed=19948
+[30/96] database_queries_006 intensity=low bg=-
+   done in 50s  sent=20248 echoed=20248
+[31/96] voip_004 intensity=low bg=-
+   done in 53s  sent=19900 echoed=19900
+[32/96] web_serving_001 intensity=low bg=-
+   done in 53s  sent=19832 echoed=19832
+[33/96] database_queries_005 intensity=low bg=-
+   done in 52s  sent=20025 echoed=20025
+[34/96] mapreduce_shuffle_003 intensity=low bg=-
+   done in 48s  sent=19891 echoed=19888
+[35/96] ml_allreduce_002 intensity=low bg=-
+   done in 51s  sent=19924 echoed=19921
+[36/96] video_streaming_003 intensity=low bg=-
+   done in 54s  sent=20128 echoed=20128
+[37/96] storage_replication_004 intensity=low bg=-
+   done in 50s  sent=20187 echoed=20182
+[38/96] database_queries_007 intensity=low bg=-
+   done in 50s  sent=20067 echoed=20067
+[39/96] log_aggregation_002 intensity=low bg=-
+   done in 54s  sent=19913 echoed=19913
+[40/96] idle_004 intensity=low bg=-
+   done in 48s  sent=20071 echoed=20071
+[41/96] video_streaming_005 intensity=low bg=-
+   done in 54s  sent=19913 echoed=19913
+[42/96] bulk_transfer_007 intensity=low bg=-
+   done in 54s  sent=20222 echoed=20222
+[43/96] parameter_server_002 intensity=low bg=-
+   done in 54s  sent=20110 echoed=20110
+[44/96] voip_001 intensity=low bg=-
+   done in 50s  sent=20293 echoed=20293
+[45/96] periodic_checkpoint_003 intensity=low bg=-
+   done in 55s  sent=20046 echoed=20046
+[46/96] bulk_transfer_006 intensity=low bg=-
+   done in 54s  sent=20200 echoed=20200
+[47/96] ml_allreduce_001 intensity=low bg=-
+   done in 51s  sent=19882 echoed=19882
+[48/96] mapreduce_shuffle_002 intensity=low bg=-
+   done in 48s  sent=19929 echoed=19929
+[49/96] storage_replication_005 intensity=low bg=-
+   done in 50s  sent=19949 echoed=19948
+[50/96] log_aggregation_004 intensity=low bg=-
+   done in 54s  sent=19928 echoed=19928
+[51/96] video_streaming_002 intensity=low bg=-
+   done in 54s  sent=20140 echoed=20140
+[52/96] voip_003 intensity=low bg=-
+   done in 50s  sent=19730 echoed=19730
+[53/96] storage_replication_007 intensity=low bg=-
+   done in 50s  sent=20047 echoed=20046
+[54/96] storage_replication_000 intensity=low bg=-
+   done in 50s  sent=20004 echoed=20004
+[55/96] ml_allreduce_003 intensity=low bg=-
+   done in 50s  sent=20123 echoed=20115
+[56/96] voip_007 intensity=low bg=-
+   done in 50s  sent=19916 echoed=19916
+[57/96] video_streaming_006 intensity=low bg=-
+   done in 54s  sent=20080 echoed=20080
+[58/96] periodic_checkpoint_006 intensity=low bg=-
+   done in 54s  sent=20085 echoed=20085
+[59/96] database_queries_003 intensity=low bg=-
+   done in 50s  sent=19959 echoed=19959
+[60/96] web_serving_007 intensity=low bg=-
+   done in 50s  sent=20197 echoed=20197
+[61/96] idle_000 intensity=low bg=-
+   done in 48s  sent=20063 echoed=20063
+[62/96] idle_002 intensity=low bg=-
+   done in 48s  sent=20202 echoed=20202
+[63/96] log_aggregation_003 intensity=low bg=-
+   done in 54s  sent=20039 echoed=20039
+[64/96] web_serving_004 intensity=low bg=-
+   done in 50s  sent=19696 echoed=19696
+[65/96] log_aggregation_006 intensity=low bg=-
+   done in 54s  sent=19945 echoed=19945
+[66/96] parameter_server_006 intensity=low bg=-
+   done in 54s  sent=19915 echoed=19915
+[67/96] web_serving_003 intensity=low bg=-
+   done in 50s  sent=20088 echoed=20088
+[68/96] storage_replication_006 intensity=low bg=-
+   done in 50s  sent=19863 echoed=19863
+[69/96] bulk_transfer_001 intensity=low bg=-
+   done in 54s  sent=19841 echoed=19841
+[70/96] log_aggregation_005 intensity=low bg=-
+   done in 54s  sent=20267 echoed=20267
+[71/96] idle_006 intensity=low bg=-
+   done in 47s  sent=19950 echoed=19950
+[72/96] bulk_transfer_002 intensity=low bg=-
+   done in 54s  sent=20247 echoed=20247
+[73/96] storage_replication_002 intensity=low bg=-
+   done in 50s  sent=20125 echoed=20125
+[74/96] ml_allreduce_000 intensity=low bg=-
+   done in 51s  sent=20090 echoed=20089
+[75/96] periodic_checkpoint_005 intensity=low bg=-
+   done in 54s  sent=20078 echoed=20078
+[76/96] web_serving_005 intensity=low bg=-
+   done in 50s  sent=20142 echoed=20142
+[77/96] database_queries_002 intensity=low bg=-
+   done in 50s  sent=19850 echoed=19850
+[78/96] idle_001 intensity=low bg=-
+   done in 47s  sent=19905 echoed=19905
+[79/96] bulk_transfer_000 intensity=low bg=-
+   done in 54s  sent=20353 echoed=20353
+[80/96] voip_005 intensity=low bg=-
+   done in 50s  sent=19944 echoed=19944
+[81/96] parameter_server_007 intensity=low bg=-
+   done in 54s  sent=20217 echoed=20217
+[82/96] parameter_server_001 intensity=low bg=-
+   done in 54s  sent=20102 echoed=20102
+[83/96] bulk_transfer_003 intensity=low bg=-
+   done in 54s  sent=19918 echoed=19918
+[84/96] mapreduce_shuffle_006 intensity=low bg=-
+   done in 48s  sent=19868 echoed=19865
+[85/96] periodic_checkpoint_004 intensity=low bg=-
+   done in 54s  sent=19963 echoed=19962
+[86/96] web_serving_002 intensity=low bg=-
+   done in 50s  sent=19946 echoed=19946
+[87/96] parameter_server_000 intensity=low bg=-
+   done in 54s  sent=20025 echoed=20021
+[88/96] storage_replication_003 intensity=low bg=-
+   done in 50s  sent=20076 echoed=20076
+[89/96] mapreduce_shuffle_004 intensity=low bg=-
+   done in 48s  sent=19797 echoed=19796
+[90/96] mapreduce_shuffle_001 intensity=low bg=-
+   done in 50s  sent=20170 echoed=20170
+[91/96] mapreduce_shuffle_007 intensity=low bg=-
+   done in 48s  sent=19775 echoed=19773
+[92/96] periodic_checkpoint_007 intensity=low bg=-
+   done in 54s  sent=19724 echoed=19723
+[93/96] database_queries_000 intensity=low bg=-
+   done in 50s  sent=20014 echoed=20014
+[94/96] periodic_checkpoint_000 intensity=low bg=-
+   done in 55s  sent=20140 echoed=20136
+[95/96] voip_000 intensity=low bg=-
+   done in 50s  sent=19972 echoed=19972
+[96/96] video_streaming_001 intensity=low bg=-
+   done in 54s  sent=19997 echoed=19997
+[collect] finished
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 02:30:31 +0000
+
+===== phase 3/7: int_high =====
+[victim-defense] mode=none
+[collect] preflight probe: [probe] sent 1001, echoed 1001, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 96 runs to do (0 already done) -> /home/fabric/work/fabric-sidechannel/data/int_high
+[collect] estimated time: 1.7 h
+[1/96] mapreduce_shuffle_005 intensity=high bg=-
+   done in 52s  sent=20243 echoed=20242
+[2/96] web_serving_006 intensity=high bg=-
+   done in 50s  sent=20015 echoed=20014
+[3/96] periodic_checkpoint_002 intensity=high bg=-
+   done in 54s  sent=20163 echoed=20163
+[4/96] parameter_server_003 intensity=high bg=-
+   done in 54s  sent=19975 echoed=19973
+[5/96] bulk_transfer_004 intensity=high bg=-
+   done in 52s  sent=20128 echoed=20126
+[6/96] database_queries_001 intensity=high bg=-
+   done in 50s  sent=19809 echoed=19809
+[7/96] video_streaming_000 intensity=high bg=-
+   done in 54s  sent=19810 echoed=19810
+[8/96] periodic_checkpoint_001 intensity=high bg=-
+   done in 54s  sent=19884 echoed=19880
+[9/96] voip_006 intensity=high bg=-
+   done in 50s  sent=20020 echoed=20020
+[10/96] parameter_server_004 intensity=high bg=-
+   done in 54s  sent=20100 echoed=20093
+[11/96] mapreduce_shuffle_000 intensity=high bg=-
+   done in 49s  sent=20163 echoed=20161
+[12/96] ml_allreduce_005 intensity=high bg=-
+   done in 54s  sent=19859 echoed=19857
+[13/96] idle_005 intensity=high bg=-
+   done in 48s  sent=20294 echoed=20294
+[14/96] ml_allreduce_007 intensity=high bg=-
+   done in 50s  sent=19971 echoed=19967
+[15/96] web_serving_000 intensity=high bg=-
+   done in 50s  sent=20182 echoed=20177
+[16/96] log_aggregation_000 intensity=high bg=-
+   done in 54s  sent=19931 echoed=19931
+[17/96] parameter_server_005 intensity=high bg=-
+   done in 54s  sent=20138 echoed=20133
+[18/96] log_aggregation_007 intensity=high bg=-
+   done in 54s  sent=19999 echoed=19999
+[19/96] video_streaming_004 intensity=high bg=-
+   done in 54s  sent=20100 echoed=20100
+[20/96] idle_007 intensity=high bg=-
+   done in 47s  sent=20304 echoed=20304
+[21/96] ml_allreduce_004 intensity=high bg=-
+   done in 54s  sent=20211 echoed=20204
+[22/96] bulk_transfer_005 intensity=high bg=-
+   done in 52s  sent=20043 echoed=20043
+[23/96] log_aggregation_001 intensity=high bg=-
+   done in 54s  sent=19888 echoed=19888
+[24/96] voip_002 intensity=high bg=-
+   done in 50s  sent=19964 echoed=19964
+[25/96] database_queries_004 intensity=high bg=-
+   done in 50s  sent=19937 echoed=19937
+[26/96] video_streaming_007 intensity=high bg=-
+   done in 54s  sent=20155 echoed=20155
+[27/96] ml_allreduce_006 intensity=high bg=-
+   done in 54s  sent=19900 echoed=19899
+[28/96] idle_003 intensity=high bg=-
+   done in 48s  sent=20101 echoed=20101
+[29/96] storage_replication_001 intensity=high bg=-
+   done in 52s  sent=19948 echoed=19943
+[30/96] database_queries_006 intensity=high bg=-
+   done in 50s  sent=20248 echoed=20248
+[31/96] voip_004 intensity=high bg=-
+   done in 50s  sent=19900 echoed=19900
+[32/96] web_serving_001 intensity=high bg=-
+   done in 50s  sent=19832 echoed=19832
+[33/96] database_queries_005 intensity=high bg=-
+   done in 50s  sent=20025 echoed=20025
+[34/96] mapreduce_shuffle_003 intensity=high bg=-
+   done in 53s  sent=19891 echoed=19890
+[35/96] ml_allreduce_002 intensity=high bg=-
+   done in 55s  sent=19924 echoed=19921
+[36/96] video_streaming_003 intensity=high bg=-
+   done in 54s  sent=20128 echoed=20128
+[37/96] storage_replication_004 intensity=high bg=-
+   done in 52s  sent=20187 echoed=20186
+[38/96] database_queries_007 intensity=high bg=-
+   done in 50s  sent=20067 echoed=20067
+[39/96] log_aggregation_002 intensity=high bg=-
+   done in 54s  sent=19913 echoed=19913
+[40/96] idle_004 intensity=high bg=-
+   done in 47s  sent=20071 echoed=20071
+[41/96] video_streaming_005 intensity=high bg=-
+   done in 54s  sent=19913 echoed=19913
+[42/96] bulk_transfer_007 intensity=high bg=-
+   done in 52s  sent=20222 echoed=20220
+[43/96] parameter_server_002 intensity=high bg=-
+   done in 54s  sent=20110 echoed=20107
+[44/96] voip_001 intensity=high bg=-
+   done in 50s  sent=20293 echoed=20293
+[45/96] periodic_checkpoint_003 intensity=high bg=-
+   done in 55s  sent=20046 echoed=20044
+[46/96] bulk_transfer_006 intensity=high bg=-
+   done in 52s  sent=20200 echoed=20199
+[47/96] ml_allreduce_001 intensity=high bg=-
+   done in 54s  sent=19882 echoed=19877
+[48/96] mapreduce_shuffle_002 intensity=high bg=-
+   done in 52s  sent=19929 echoed=19929
+[49/96] storage_replication_005 intensity=high bg=-
+   done in 52s  sent=19949 echoed=19945
+[50/96] log_aggregation_004 intensity=high bg=-
+   done in 54s  sent=19928 echoed=19928
+[51/96] video_streaming_002 intensity=high bg=-
+   done in 54s  sent=20140 echoed=20140
+[52/96] voip_003 intensity=high bg=-
+   done in 50s  sent=19730 echoed=19730
+[53/96] storage_replication_007 intensity=high bg=-
+   done in 52s  sent=20047 echoed=20043
+[54/96] storage_replication_000 intensity=high bg=-
+   done in 52s  sent=20004 echoed=20002
+[55/96] ml_allreduce_003 intensity=high bg=-
+   done in 54s  sent=20123 echoed=20119
+[56/96] voip_007 intensity=high bg=-
+   done in 50s  sent=19916 echoed=19916
+[57/96] video_streaming_006 intensity=high bg=-
+   done in 54s  sent=20080 echoed=20080
+[58/96] periodic_checkpoint_006 intensity=high bg=-
+   done in 54s  sent=20085 echoed=20081
+[59/96] database_queries_003 intensity=high bg=-
+   done in 50s  sent=19959 echoed=19959
+[60/96] web_serving_007 intensity=high bg=-
+   done in 50s  sent=20197 echoed=20195
+[61/96] idle_000 intensity=high bg=-
+   done in 48s  sent=20063 echoed=20063
+[62/96] idle_002 intensity=high bg=-
+   done in 47s  sent=20202 echoed=20202
+[63/96] log_aggregation_003 intensity=high bg=-
+   done in 54s  sent=20039 echoed=20039
+[64/96] web_serving_004 intensity=high bg=-
+   done in 50s  sent=19696 echoed=19695
+[65/96] log_aggregation_006 intensity=high bg=-
+   done in 54s  sent=19945 echoed=19945
+[66/96] parameter_server_006 intensity=high bg=-
+   done in 54s  sent=19915 echoed=19915
+[67/96] web_serving_003 intensity=high bg=-
+   done in 50s  sent=20088 echoed=20083
+[68/96] storage_replication_006 intensity=high bg=-
+   done in 52s  sent=19863 echoed=19860
+[69/96] bulk_transfer_001 intensity=high bg=-
+   done in 52s  sent=19841 echoed=19840
+[70/96] log_aggregation_005 intensity=high bg=-
+   done in 54s  sent=20267 echoed=20267
+[71/96] idle_006 intensity=high bg=-
+   done in 47s  sent=19950 echoed=19950
+[72/96] bulk_transfer_002 intensity=high bg=-
+   done in 52s  sent=20247 echoed=20247
+[73/96] storage_replication_002 intensity=high bg=-
+   done in 52s  sent=20125 echoed=20119
+[74/96] ml_allreduce_000 intensity=high bg=-
+   done in 54s  sent=20090 echoed=20086
+[75/96] periodic_checkpoint_005 intensity=high bg=-
+   done in 54s  sent=20078 echoed=20071
+[76/96] web_serving_005 intensity=high bg=-
+   done in 50s  sent=20142 echoed=20138
+[77/96] database_queries_002 intensity=high bg=-
+   done in 50s  sent=19850 echoed=19850
+[78/96] idle_001 intensity=high bg=-
+   done in 48s  sent=19905 echoed=19905
+[79/96] bulk_transfer_000 intensity=high bg=-
+   done in 52s  sent=20353 echoed=20350
+[80/96] voip_005 intensity=high bg=-
+   done in 50s  sent=19944 echoed=19944
+[81/96] parameter_server_007 intensity=high bg=-
+   done in 54s  sent=20217 echoed=20215
+[82/96] parameter_server_001 intensity=high bg=-
+   done in 54s  sent=20102 echoed=20100
+[83/96] bulk_transfer_003 intensity=high bg=-
+   done in 52s  sent=19918 echoed=19917
+[84/96] mapreduce_shuffle_006 intensity=high bg=-
+   done in 52s  sent=19868 echoed=19857
+[85/96] periodic_checkpoint_004 intensity=high bg=-
+   done in 54s  sent=19963 echoed=19963
+[86/96] web_serving_002 intensity=high bg=-
+   done in 50s  sent=19946 echoed=19944
+[87/96] parameter_server_000 intensity=high bg=-
+   done in 54s  sent=20025 echoed=20022
+[88/96] storage_replication_003 intensity=high bg=-
+   done in 52s  sent=20076 echoed=20074
+[89/96] mapreduce_shuffle_004 intensity=high bg=-
+   done in 50s  sent=19797 echoed=19796
+[90/96] mapreduce_shuffle_001 intensity=high bg=-
+   done in 52s  sent=20170 echoed=20167
+[91/96] mapreduce_shuffle_007 intensity=high bg=-
+   done in 52s  sent=19775 echoed=19773
+[92/96] periodic_checkpoint_007 intensity=high bg=-
+   done in 55s  sent=19724 echoed=19721
+[93/96] database_queries_000 intensity=high bg=-
+   done in 50s  sent=20014 echoed=20014
+[94/96] periodic_checkpoint_000 intensity=high bg=-
+   done in 55s  sent=20140 echoed=20136
+[95/96] voip_000 intensity=high bg=-
+   done in 50s  sent=19972 echoed=19972
+[96/96] video_streaming_001 intensity=high bg=-
+   done in 54s  sent=19997 echoed=19997
+[collect] finished
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 03:57:30 +0000
+
+===== phase 4/7: mixed =====
+[victim-defense] mode=none
+[collect] preflight probe: [probe] sent 999, echoed 999, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 96 runs to do (0 already done) -> /home/fabric/work/fabric-sidechannel/data/mixed
+[collect] estimated time: 1.7 h
+[1/96] mapreduce_shuffle_005 intensity=med bg=voip
+   done in 50s  sent=20243 echoed=20238
+[2/96] web_serving_006 intensity=med bg=bulk_transfer
+   done in 54s  sent=20015 echoed=20015
+[3/96] periodic_checkpoint_002 intensity=med bg=voip
+   done in 54s  sent=19975 echoed=19969
+[4/96] parameter_server_003 intensity=med bg=mapreduce_shuffle
+   done in 55s  sent=20128 echoed=20127
+[5/96] bulk_transfer_004 intensity=med bg=storage_replication
+   done in 52s  sent=19810 echoed=19808
+[6/96] database_queries_001 intensity=med bg=log_aggregation
+   done in 54s  sent=19884 echoed=19884
+[7/96] video_streaming_000 intensity=med bg=voip
+   done in 54s  sent=20100 echoed=20100
+[8/96] periodic_checkpoint_001 intensity=med bg=mapreduce_shuffle
+   done in 54s  sent=20163 echoed=20158
+[9/96] voip_006 intensity=med bg=log_aggregation
+   done in 54s  sent=20294 echoed=20294
+[10/96] parameter_server_004 intensity=med bg=mapreduce_shuffle
+   done in 54s  sent=19971 echoed=19968
+[11/96] mapreduce_shuffle_000 intensity=med bg=log_aggregation
+   done in 54s  sent=19931 echoed=19931
+[12/96] ml_allreduce_005 intensity=med bg=storage_replication
+   done in 52s  sent=19999 echoed=19998
+[13/96] idle_005 intensity=med bg=-
+   done in 47s  sent=20100 echoed=20100
+[14/96] ml_allreduce_007 intensity=med bg=log_aggregation
+   done in 54s  sent=20304 echoed=20302
+[15/96] web_serving_000 intensity=med bg=mapreduce_shuffle
+   done in 50s  sent=20043 echoed=20039
+[16/96] log_aggregation_000 intensity=med bg=bulk_transfer
+   done in 54s  sent=19964 echoed=19964
+[17/96] parameter_server_005 intensity=med bg=log_aggregation
+   done in 54s  sent=20155 echoed=20149
+[18/96] log_aggregation_007 intensity=med bg=web_serving
+   done in 54s  sent=20101 echoed=20101
+[19/96] video_streaming_004 intensity=med bg=voip
+   done in 54s  sent=20248 echoed=20248
+[20/96] idle_007 intensity=med bg=-
+   done in 48s  sent=19900 echoed=19900
+[21/96] ml_allreduce_004 intensity=med bg=voip
+   done in 51s  sent=19832 echoed=19828
+[22/96] bulk_transfer_005 intensity=med bg=periodic_checkpoint
+   done in 54s  sent=20025 echoed=20020
+[23/96] log_aggregation_001 intensity=med bg=periodic_checkpoint
+   done in 55s  sent=19924 echoed=19920
+[24/96] voip_002 intensity=med bg=mapreduce_shuffle
+   done in 50s  sent=20187 echoed=20186
+[25/96] database_queries_004 intensity=med bg=ml_allreduce
+   done in 51s  sent=19913 echoed=19909
+[26/96] video_streaming_007 intensity=med bg=ml_allreduce
+   done in 54s  sent=19913 echoed=19912
+[27/96] ml_allreduce_006 intensity=med bg=storage_replication
+   done in 52s  sent=20110 echoed=20107
+[28/96] idle_003 intensity=med bg=-
+   done in 48s  sent=20293 echoed=20293
+[29/96] storage_replication_001 intensity=med bg=database_queries
+   done in 52s  sent=20046 echoed=20042
+[30/96] database_queries_006 intensity=med bg=video_streaming
+   done in 54s  sent=19882 echoed=19882
+[31/96] voip_004 intensity=med bg=database_queries
+   done in 50s  sent=19949 echoed=19949
+[32/96] web_serving_001 intensity=med bg=ml_allreduce
+   done in 51s  sent=20140 echoed=20137
+[33/96] database_queries_005 intensity=med bg=log_aggregation
+   done in 54s  sent=20047 echoed=20047
+[34/96] mapreduce_shuffle_003 intensity=med bg=log_aggregation
+   done in 54s  sent=20123 echoed=20122
+[35/96] ml_allreduce_002 intensity=med bg=periodic_checkpoint
+   done in 55s  sent=20080 echoed=20077
+[36/96] video_streaming_003 intensity=med bg=ml_allreduce
+   done in 54s  sent=19959 echoed=19958
+[37/96] storage_replication_004 intensity=med bg=ml_allreduce
+   done in 52s  sent=20063 echoed=20057
+[38/96] database_queries_007 intensity=med bg=web_serving
+   done in 50s  sent=20039 echoed=20039
+[39/96] log_aggregation_002 intensity=med bg=periodic_checkpoint
+   done in 55s  sent=19945 echoed=19945
+[40/96] idle_004 intensity=med bg=-
+   done in 47s  sent=20088 echoed=20088
+[41/96] video_streaming_005 intensity=med bg=storage_replication
+   done in 54s  sent=19863 echoed=19862
+[42/96] bulk_transfer_007 intensity=med bg=periodic_checkpoint
+   done in 54s  sent=19841 echoed=19833
+[43/96] parameter_server_002 intensity=med bg=bulk_transfer
+   done in 55s  sent=19950 echoed=19947
+[44/96] voip_001 intensity=med bg=video_streaming
+   done in 54s  sent=20125 echoed=20125
+[45/96] periodic_checkpoint_003 intensity=med bg=web_serving
+   done in 55s  sent=20078 echoed=20076
+[46/96] bulk_transfer_006 intensity=med bg=voip
+   done in 52s  sent=19850 echoed=19839
+[47/96] ml_allreduce_001 intensity=med bg=voip
+   done in 52s  sent=19905 echoed=19903
+[48/96] mapreduce_shuffle_002 intensity=med bg=voip
+   done in 51s  sent=20353 echoed=20353
+[49/96] storage_replication_005 intensity=med bg=web_serving
+   done in 52s  sent=19944 echoed=19940
+[50/96] log_aggregation_004 intensity=med bg=parameter_server
+   done in 54s  sent=20102 echoed=20101
+[51/96] video_streaming_002 intensity=med bg=mapreduce_shuffle
+   done in 54s  sent=19868 echoed=19866
+[52/96] voip_003 intensity=med bg=database_queries
+   done in 50s  sent=19946 echoed=19946
+[53/96] storage_replication_007 intensity=med bg=web_serving
+   done in 52s  sent=20076 echoed=20076
+[54/96] storage_replication_000 intensity=med bg=database_queries
+   done in 52s  sent=20170 echoed=20165
+[55/96] ml_allreduce_003 intensity=med bg=periodic_checkpoint
+   done in 55s  sent=19724 echoed=19720
+[56/96] voip_007 intensity=med bg=database_queries
+   done in 50s  sent=20140 echoed=20140
+[57/96] video_streaming_006 intensity=med bg=mapreduce_shuffle
+   done in 54s  sent=19997 echoed=19997
+[58/96] periodic_checkpoint_006 intensity=med bg=web_serving
+   done in 54s  sent=20031 echoed=20030
+[59/96] database_queries_003 intensity=med bg=voip
+   done in 50s  sent=19661 echoed=19661
+[60/96] web_serving_007 intensity=med bg=storage_replication
+   done in 50s  sent=20259 echoed=20256
+[61/96] idle_000 intensity=med bg=-
+   done in 48s  sent=19761 echoed=19761
+[62/96] idle_002 intensity=med bg=-
+   done in 48s  sent=20143 echoed=20143
+[63/96] log_aggregation_003 intensity=med bg=storage_replication
+   done in 54s  sent=19906 echoed=19904
+[64/96] web_serving_004 intensity=med bg=mapreduce_shuffle
+   done in 50s  sent=20069 echoed=20063
+[65/96] log_aggregation_006 intensity=med bg=ml_allreduce
+   done in 54s  sent=19884 echoed=19881
+[66/96] parameter_server_006 intensity=med bg=web_serving
+   done in 54s  sent=19738 echoed=19736
+[67/96] web_serving_003 intensity=med bg=storage_replication
+   done in 50s  sent=19928 echoed=19926
+[68/96] storage_replication_006 intensity=med bg=mapreduce_shuffle
+   done in 52s  sent=19974 echoed=19972
+[69/96] bulk_transfer_001 intensity=med bg=mapreduce_shuffle
+   done in 52s  sent=19904 echoed=19900
+[70/96] log_aggregation_005 intensity=med bg=voip
+   done in 54s  sent=20315 echoed=20315
+[71/96] idle_006 intensity=med bg=-
+   done in 47s  sent=20076 echoed=20076
+[72/96] bulk_transfer_002 intensity=med bg=parameter_server
+   done in 54s  sent=19984 echoed=19974
+[73/96] storage_replication_002 intensity=med bg=database_queries
+   done in 52s  sent=19988 echoed=19987
+[74/96] ml_allreduce_000 intensity=med bg=video_streaming
+   done in 54s  sent=20131 echoed=20130
+[75/96] periodic_checkpoint_005 intensity=med bg=parameter_server
+   done in 55s  sent=20056 echoed=20052
+[76/96] web_serving_005 intensity=med bg=parameter_server
+   done in 54s  sent=19943 echoed=19938
+[77/96] database_queries_002 intensity=med bg=web_serving
+   done in 50s  sent=19997 echoed=19997
+[78/96] idle_001 intensity=med bg=-
+   done in 47s  sent=19982 echoed=19982
+[79/96] bulk_transfer_000 intensity=med bg=mapreduce_shuffle
+   done in 52s  sent=19912 echoed=19911
+[80/96] voip_005 intensity=med bg=log_aggregation
+   done in 54s  sent=19804 echoed=19804
+[81/96] parameter_server_007 intensity=med bg=voip
+   done in 54s  sent=20024 echoed=20019
+[82/96] parameter_server_001 intensity=med bg=periodic_checkpoint
+   done in 55s  sent=19997 echoed=19997
+[83/96] bulk_transfer_003 intensity=med bg=video_streaming
+   done in 54s  sent=20003 echoed=20000
+[84/96] mapreduce_shuffle_006 intensity=med bg=video_streaming
+   done in 54s  sent=20072 echoed=20072
+[85/96] periodic_checkpoint_004 intensity=med bg=voip
+   done in 54s  sent=20005 echoed=19996
+[86/96] web_serving_002 intensity=med bg=ml_allreduce
+   done in 50s  sent=19957 echoed=19952
+[87/96] parameter_server_000 intensity=med bg=storage_replication
+   done in 54s  sent=20147 echoed=20140
+[88/96] storage_replication_003 intensity=med bg=ml_allreduce
+   done in 52s  sent=20012 echoed=20011
+[89/96] mapreduce_shuffle_004 intensity=med bg=ml_allreduce
+   done in 52s  sent=20319 echoed=20315
+[90/96] mapreduce_shuffle_001 intensity=med bg=database_queries
+   done in 51s  sent=20126 echoed=20119
+[91/96] mapreduce_shuffle_007 intensity=med bg=storage_replication
+   done in 50s  sent=20064 echoed=20063
+[92/96] periodic_checkpoint_007 intensity=med bg=web_serving
+   done in 54s  sent=20143 echoed=20139
+[93/96] database_queries_000 intensity=med bg=parameter_server
+   done in 54s  sent=20055 echoed=20055
+[94/96] periodic_checkpoint_000 intensity=med bg=mapreduce_shuffle
+   done in 54s  sent=19928 echoed=19926
+[95/96] voip_000 intensity=med bg=parameter_server
+   done in 54s  sent=20008 echoed=20002
+[96/96] video_streaming_001 intensity=med bg=web_serving
+   done in 54s  sent=19945 echoed=19945
+[collect] finished
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 05:25:23 +0000
+
+===== phase 5/7: def_vshape =====
+[victim-defense] mode=shape
+[collect] preflight probe: [probe] sent 952, echoed 952, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 120 runs to do (0 already done) -> /home/fabric/work/fabric-sidechannel/data/def_vshape
+[collect] estimated time: 2.1 h
+[1/120] idle_009 intensity=med bg=-
+   done in 47s  sent=20163 echoed=20163
+[2/120] log_aggregation_001 intensity=med bg=-
+   done in 54s  sent=19859 echoed=19859
+[3/120] video_streaming_000 intensity=med bg=-
+   done in 54s  sent=20294 echoed=20294
+[4/120] voip_000 intensity=med bg=-
+   done in 50s  sent=19971 echoed=19971
+[5/120] parameter_server_008 intensity=med bg=-
+   done in 56s  sent=20182 echoed=20182
+[6/120] database_queries_001 intensity=med bg=-
+   done in 50s  sent=19931 echoed=19931
+[7/120] bulk_transfer_004 intensity=med bg=-
+   done in 52s  sent=20138 echoed=20138
+[8/120] mapreduce_shuffle_009 intensity=med bg=-
+   done in 53s  sent=19999 echoed=19999
+[9/120] web_serving_008 intensity=med bg=-
+   done in 82s  sent=20100 echoed=20100
+[10/120] periodic_checkpoint_000 intensity=med bg=-
+   done in 54s  sent=20304 echoed=20304
+[11/120] periodic_checkpoint_004 intensity=med bg=-
+   done in 54s  sent=20211 echoed=20211
+[12/120] voip_005 intensity=med bg=-
+   done in 50s  sent=20043 echoed=20043
+[13/120] video_streaming_002 intensity=med bg=-
+   done in 54s  sent=19888 echoed=19888
+[14/120] mapreduce_shuffle_008 intensity=med bg=-
+   done in 48s  sent=19964 echoed=19964
+[15/120] idle_004 intensity=med bg=-
+   done in 48s  sent=19937 echoed=19937
+[16/120] mapreduce_shuffle_001 intensity=med bg=-
+   done in 50s  sent=20155 echoed=20155
+[17/120] mapreduce_shuffle_003 intensity=med bg=-
+   done in 52s  sent=19900 echoed=19900
+[18/120] ml_allreduce_002 intensity=med bg=-
+   done in 62s  sent=20101 echoed=20101
+[19/120] voip_004 intensity=med bg=-
+   done in 50s  sent=19948 echoed=19948
+[20/120] bulk_transfer_009 intensity=med bg=-
+   done in 51s  sent=20248 echoed=20248
+[21/120] log_aggregation_002 intensity=med bg=-
+   done in 54s  sent=19900 echoed=19900
+[22/120] idle_006 intensity=med bg=-
+   done in 47s  sent=19832 echoed=19832
+[23/120] voip_006 intensity=med bg=-
+   done in 50s  sent=20025 echoed=20025
+[24/120] voip_003 intensity=med bg=-
+   done in 50s  sent=19891 echoed=19891
+[25/120] web_serving_009 intensity=med bg=-
+   done in 84s  sent=19924 echoed=19924
+[26/120] web_serving_006 intensity=med bg=-
+   done in 86s  sent=20128 echoed=20128
+[27/120] storage_replication_005 intensity=med bg=-
+   done in 50s  sent=20187 echoed=20187
+[28/120] ml_allreduce_000 intensity=med bg=-
+   done in 62s  sent=20067 echoed=20067
+[29/120] periodic_checkpoint_006 intensity=med bg=-
+   done in 54s  sent=19913 echoed=19913
+[30/120] web_serving_003 intensity=med bg=-
+   done in 91s  sent=20071 echoed=20071
+[31/120] video_streaming_004 intensity=med bg=-
+   done in 54s  sent=19913 echoed=19913
+[32/120] bulk_transfer_006 intensity=med bg=-
+   done in 52s  sent=20222 echoed=20222
+[33/120] log_aggregation_004 intensity=med bg=-
+   done in 54s  sent=20110 echoed=20110
+[34/120] bulk_transfer_005 intensity=med bg=-
+   done in 52s  sent=20293 echoed=20293
+[35/120] web_serving_005 intensity=med bg=-
+   done in 88s  sent=20046 echoed=20046
+[36/120] mapreduce_shuffle_004 intensity=med bg=-
+   done in 48s  sent=20200 echoed=20200
+[37/120] periodic_checkpoint_001 intensity=med bg=-
+   done in 54s  sent=19882 echoed=19882
+[38/120] storage_replication_004 intensity=med bg=-
+   done in 50s  sent=19929 echoed=19929
+[39/120] database_queries_003 intensity=med bg=-
+   done in 50s  sent=19949 echoed=19949
+[40/120] idle_002 intensity=med bg=-
+   done in 47s  sent=19928 echoed=19928
+[41/120] web_serving_000 intensity=med bg=-
+   done in 90s  sent=20140 echoed=20140
+[42/120] parameter_server_006 intensity=med bg=-
+   done in 56s  sent=19730 echoed=19730
+[43/120] idle_007 intensity=med bg=-
+   done in 47s  sent=20047 echoed=20047
+[44/120] video_streaming_005 intensity=med bg=-
+   done in 54s  sent=20004 echoed=20004
+[45/120] ml_allreduce_001 intensity=med bg=-
+   done in 62s  sent=20123 echoed=20123
+[46/120] web_serving_001 intensity=med bg=-
+   done in 85s  sent=19916 echoed=19916
+[47/120] voip_008 intensity=med bg=-
+   done in 50s  sent=20080 echoed=20080
+[48/120] ml_allreduce_009 intensity=med bg=-
+   done in 62s  sent=20085 echoed=20085
+[49/120] periodic_checkpoint_009 intensity=med bg=-
+   done in 54s  sent=19959 echoed=19959
+[50/120] parameter_server_004 intensity=med bg=-
+   done in 56s  sent=20197 echoed=20197
+[51/120] database_queries_002 intensity=med bg=-
+   done in 50s  sent=20063 echoed=20063
+[52/120] parameter_server_005 intensity=med bg=-
+   done in 56s  sent=20202 echoed=20202
+[53/120] log_aggregation_000 intensity=med bg=-
+   done in 54s  sent=20039 echoed=20039
+[54/120] idle_003 intensity=med bg=-
+   done in 48s  sent=19696 echoed=19696
+[55/120] database_queries_005 intensity=med bg=-
+   done in 50s  sent=19945 echoed=19945
+[56/120] parameter_server_001 intensity=med bg=-
+   done in 56s  sent=19915 echoed=19915
+[57/120] video_streaming_001 intensity=med bg=-
+   done in 54s  sent=20088 echoed=20088
+[58/120] database_queries_007 intensity=med bg=-
+   done in 50s  sent=19863 echoed=19863
+[59/120] bulk_transfer_007 intensity=med bg=-
+   done in 52s  sent=19841 echoed=19841
+[60/120] periodic_checkpoint_008 intensity=med bg=-
+   done in 54s  sent=20267 echoed=20267
+[61/120] voip_009 intensity=med bg=-
+   done in 50s  sent=19950 echoed=19950
+[62/120] database_queries_006 intensity=med bg=-
+   done in 50s  sent=20247 echoed=20247
+[63/120] log_aggregation_008 intensity=med bg=-
+   done in 54s  sent=20125 echoed=20125
+[64/120] video_streaming_003 intensity=med bg=-
+   done in 54s  sent=20090 echoed=20090
+[65/120] storage_replication_003 intensity=med bg=-
+   done in 50s  sent=20078 echoed=20078
+[66/120] ml_allreduce_003 intensity=med bg=-
+   done in 62s  sent=20142 echoed=20142
+[67/120] log_aggregation_006 intensity=med bg=-
+   done in 54s  sent=19850 echoed=19850
+[68/120] web_serving_007 intensity=med bg=-
+   done in 89s  sent=19905 echoed=19905
+[69/120] ml_allreduce_008 intensity=med bg=-
+   done in 62s  sent=20353 echoed=20353
+[70/120] mapreduce_shuffle_006 intensity=med bg=-
+   done in 48s  sent=19944 echoed=19944
+[71/120] idle_008 intensity=med bg=-
+   done in 47s  sent=20217 echoed=20217
+[72/120] database_queries_004 intensity=med bg=-
+   done in 50s  sent=20102 echoed=20102
+[73/120] voip_001 intensity=med bg=-
+   done in 50s  sent=19918 echoed=19918
+[74/120] mapreduce_shuffle_000 intensity=med bg=-
+   done in 49s  sent=19868 echoed=19868
+[75/120] idle_001 intensity=med bg=-
+   done in 47s  sent=19963 echoed=19963
+[76/120] ml_allreduce_006 intensity=med bg=-
+   done in 62s  sent=19946 echoed=19946
+[77/120] video_streaming_008 intensity=med bg=-
+   done in 54s  sent=20025 echoed=20025
+[78/120] parameter_server_007 intensity=med bg=-
+   done in 56s  sent=20076 echoed=20076
+[79/120] log_aggregation_005 intensity=med bg=-
+   done in 54s  sent=19797 echoed=19797
+[80/120] ml_allreduce_004 intensity=med bg=-
+   done in 62s  sent=20170 echoed=20170
+[81/120] video_streaming_007 intensity=med bg=-
+   done in 54s  sent=19775 echoed=19775
+[82/120] storage_replication_006 intensity=med bg=-
+   done in 50s  sent=19724 echoed=19724
+[83/120] bulk_transfer_001 intensity=med bg=-
+   done in 51s  sent=20014 echoed=20014
+[84/120] parameter_server_009 intensity=med bg=-
+   done in 56s  sent=20140 echoed=20140
+[85/120] storage_replication_007 intensity=med bg=-
+   done in 50s  sent=19972 echoed=19972
+[86/120] log_aggregation_007 intensity=med bg=-
+   done in 54s  sent=19997 echoed=19997
+[87/120] bulk_transfer_002 intensity=med bg=-
+   ! download failed: [Errno 28] No space left on device
+[88/120] storage_replication_001 intensity=med bg=-
+   ! log fetch failed: [Errno 28] No space left on device
+   ! download failed: [Errno 28] No space left on device
+[89/12User: benjaminrosenberg42@gmail.com bastion key is valid!
+Configuration is valid
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 07:33:43 +0000
+
+===== phase 1/7: base =====
+[victim-defense] mode=none
+[collect] preflight probe: [probe] sent 968, echoed 968, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 0 runs to do (240 already done) -> /home/fabric/work/fabric-sidechannel/data/base
+[collect] estimated time: 0.0 h
+[collect] finished
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 07:35:33 +0000
+
+===== phase 2/7: int_low =====
+[victim-defense] mode=none
+[collect] preflight probe: [probe] sent 938, echoed 938, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 0 runs to do (96 already done) -> /home/fabric/work/fabric-sidechannel/data/int_low
+[collect] estimated time: 0.0 h
+[collect] finished
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 07:36:23 +0000
+
+===== phase 3/7: int_high =====
+[victim-defense] mode=none
+[collect] preflight probe: [probe] sent 1003, echoed 1003, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 0 runs to do (96 already done) -> /home/fabric/work/fabric-sidechannel/data/int_high
+[collect] estimated time: 0.0 h
+[collect] finished
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 07:37:13 +0000
+
+===== phase 4/7: mixed =====
+[victim-defense] mode=none
+[collect] preflight probe: [probe] sent 998, echoed 998, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 0 runs to do (96 already done) -> /home/fabric/work/fabric-sidechannel/data/mixed
+[collect] estimated time: 0.0 h
+[collect] finished
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 07:38:02 +0000
+
+===== phase 5/7: def_vshape =====
+[victim-defense] mode=shape
+[collect] preflight probe: [probe] sent 1019, echoed 1019, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 34 runs to do (86 already done) -> /home/fabric/work/fabric-sidechannel/data/def_vshape
+[collect] estimated time: 0.6 h
+[1/34] bulk_transfer_002 intensity=med bg=-
+   done in 53s  sent=20163 echoed=20163
+[2/34] storage_replication_001 intensity=med bg=-
+   done in 51s  sent=19859 echoed=19859
+[3/34] database_queries_000 intensity=med bg=-
+   done in 51s  sent=20294 echoed=20294
+[4/34] periodic_checkpoint_003 intensity=med bg=-
+   done in 55s  sent=19971 echoed=19971
+[5/34] mapreduce_shuffle_005 intensity=med bg=-
+   done in 53s  sent=20182 echoed=20182
+[6/34] video_streaming_009 intensity=med bg=-
+   done in 55s  sent=19931 echoed=19931
+[7/34] voip_002 intensity=med bg=-
+   done in 51s  sent=20138 echoed=20138
+[8/34] web_serving_004 intensity=med bg=-
+   done in 91s  sent=19999 echoed=19999
+[9/34] storage_replication_009 intensity=med bg=-
+   done in 51s  sent=20100 echoed=20100
+[10/34] log_aggregation_009 intensity=med bg=-
+   done in 55s  sent=20304 echoed=20304
+[11/34] bulk_transfer_000 intensity=med bg=-
+   done in 53s  sent=20211 echoed=20211
+[12/34] idle_000 intensity=med bg=-
+   done in 48s  sent=20043 echoed=20043
+[13/34] mapreduce_shuffle_007 intensity=med bg=-
+   done in 49s  sent=19888 echoed=19888
+[14/34] ml_allreduce_005 intensity=med bg=-
+   done in 63s  sent=19964 echoed=19964
+[15/34] database_queries_009 intensity=med bg=-
+   done in 51s  sent=19937 echoed=19937
+[16/34] bulk_transfer_003 intensity=med bg=-
+   done in 53s  sent=20155 echoed=20155
+[17/34] parameter_server_002 intensity=med bg=-
+   done in 57s  sent=19900 echoed=19900
+[18/34] periodic_checkpoint_002 intensity=med bg=-
+   done in 55s  sent=20101 echoed=20101
+[19/34] video_streaming_006 intensity=med bg=-
+   done in 55s  sent=19948 echoed=19948
+[20/34] storage_replication_000 intensity=med bg=-
+   done in 51s  sent=20248 echoed=20248
+[21/34] database_queries_008 intensity=med bg=-
+   done in 51s  sent=19900 echoed=19900
+[22/34] log_aggregation_003 intensity=med bg=-
+   done in 55s  sent=19832 echoed=19832
+[23/34] parameter_server_000 intensity=med bg=-
+   done in 57s  sent=20025 echoed=20025
+[24/34] ml_allreduce_007 intensity=med bg=-
+   done in 63s  sent=19891 echoed=19891
+[25/34] idle_005 intensity=med bg=-
+   done in 48s  sent=19923 echoed=19923
+[26/34] parameter_server_003 intensity=med bg=-
+   done in 57s  sent=20128 echoed=20128
+[27/34] periodic_checkpoint_005 intensity=med bg=-
+   done in 55s  sent=20187 echoed=20187
+[28/34] web_serving_002 intensity=med bg=-
+   done in 89s  sent=20067 echoed=20067
+[29/34] bulk_transfer_008 intensity=med bg=-
+   done in 53s  sent=19913 echoed=19913
+[30/34] voip_007 intensity=med bg=-
+   done in 51s  sent=20071 echoed=20071
+[31/34] storage_replication_002 intensity=med bg=-
+   done in 51s  sent=19913 echoed=19913
+[32/34] storage_replication_008 intensity=med bg=-
+   done in 51s  sent=20222 echoed=20222
+[33/34] mapreduce_shuffle_002 intensity=med bg=-
+   done in 52s  sent=20110 echoed=20110
+[34/34] periodic_checkpoint_007 intensity=med bg=-
+   done in 55s  sent=20293 echoed=20293
+[victim-defense] mode=none
+[collect] finished
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 08:11:29 +0000
+
+===== phase 6/7: def_vpad =====
+[victim-defense] mode=pad
+[collect] preflight probe: [probe] sent 998, echoed 998, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 120 runs to do (0 already done) -> /home/fabric/work/fabric-sidechannel/data/def_vpad
+[collect] estimated time: 2.1 h
+[1/120] idle_009 intensity=med bg=-
+   done in 48s  sent=20163 echoed=20163
+[2/120] log_aggregation_001 intensity=med bg=-
+   done in 55s  sent=19859 echoed=19859
+[3/120] video_streaming_000 intensity=med bg=-
+   done in 55s  sent=20294 echoed=20294
+[4/120] voip_000 intensity=med bg=-
+   done in 51s  sent=19971 echoed=19971
+[5/120] parameter_server_008 intensity=med bg=-
+   done in 57s  sent=20182 echoed=20182
+[6/120] database_queries_001 intensity=med bg=-
+   done in 51s  sent=19931 echoed=19931
+[7/120] bulk_transfer_004 intensity=med bg=-
+   done in 53s  sent=20138 echoed=20138
+[8/120] mapreduce_shuffle_009 intensity=med bg=-
+   done in 52s  sent=19999 echoed=19999
+[9/120] web_serving_008 intensity=med bg=-
+   done in 83s  sent=20100 echoed=20100
+[10/120] periodic_checkpoint_000 intensity=med bg=-
+   done in 55s  sent=20304 echoed=20304
+[11/120] periodic_checkpoint_004 intensity=med bg=-
+   done in 55s  sent=20211 echoed=20211
+[12/120] voip_005 intensity=med bg=-
+   done in 51s  sent=20043 echoed=20043
+[13/120] video_streaming_002 intensity=med bg=-
+   done in 55s  sent=19888 echoed=19888
+[14/120] mapreduce_shuffle_008 intensity=med bg=-
+   done in 49s  sent=19964 echoed=19964
+[15/120] idle_004 intensity=med bg=-
+   done in 49s  sent=19937 echoed=19937
+[16/120] mapreduce_shuffle_001 intensity=med bg=-
+   done in 49s  sent=20155 echoed=20155
+[17/120] mapreduce_shuffle_003 intensity=med bg=-
+   done in 52s  sent=19900 echoed=19900
+[18/120] ml_allreduce_002 intensity=med bg=-
+   done in 63s  sent=20101 echoed=20101
+[19/120] voip_004 intensity=med bg=-
+   done in 51s  sent=19948 echoed=19948
+[20/120] bulk_transfer_009 intensity=med bg=-
+   done in 53s  sent=20248 echoed=20248
+[21/120] log_aggregation_002 intensity=med bg=-
+   done in 55s  sent=19900 echoed=19900
+[22/120] idle_006 intensity=med bg=-
+   done in 48s  sent=19832 echoed=19832
+[23/120] voip_006 intensity=med bg=-
+   done in 51s  sent=20025 echoed=20025
+[24/120] voip_003 intensity=med bg=-
+   done in 51s  sent=19891 echoed=19891
+[25/120] web_serving_009 intensity=med bg=-
+   done in 85s  sent=19924 echoed=19924
+[26/120] web_serving_006 intensity=med bg=-
+   done in 87s  sent=20128 echoed=20128
+[27/120] storage_replication_005 intensity=med bg=-
+   done in 51s  sent=20187 echoed=20187
+[28/120] ml_allreduce_000 intensity=med bg=-
+   done in 63s  sent=20067 echoed=20067
+[29/120] periodic_checkpoint_006 intensity=med bg=-
+   done in 55s  sent=19913 echoed=19913
+[30/120] web_serving_003 intensity=med bg=-
+   done in 92s  sent=20071 echoed=20071
+[31/120] video_streaming_004 intensity=med bg=-
+   done in 55s  sent=19913 echoed=19913
+[32/120] bulk_transfer_006 intensity=med bg=-
+   done in 53s  sent=20222 echoed=20222
+[33/120] log_aggregation_004 intensity=med bg=-
+   done in 55s  sent=20110 echoed=20110
+[34/120] bulk_transfer_005 intensity=med bg=-
+   done in 53s  sent=20293 echoed=20293
+[35/120] web_serving_005 intensity=med bg=-
+   done in 89s  sent=20046 echoed=20046
+[36/120] mapreduce_shuffle_004 intensity=med bg=-
+   done in 53s  sent=20200 echoed=20200
+[37/120] periodic_checkpoint_001 intensity=med bg=-
+   done in 55s  sent=19882 echoed=19882
+[38/120] storage_replication_004 intensity=med bg=-
+   done in 51s  sent=19929 echoed=19929
+[39/120] database_queries_003 intensity=med bg=-
+   done in 51s  sent=19949 echoed=19949
+[40/120] idle_002 intensity=med bg=-
+   done in 49s  sent=19928 echoed=19928
+[41/120] web_serving_000 intensity=med bg=-
+   done in 91s  sent=20140 echoed=20140
+[42/120] parameter_server_006 intensity=med bg=-
+   done in 57s  sent=19730 echoed=19730
+[43/120] idle_007 intensity=med bg=-
+   done in 49s  sent=20047 echoed=20047
+[44/120] video_streaming_005 intensity=med bg=-
+   done in 55s  sent=20004 echoed=20004
+[45/120] ml_allreduce_001 intensity=med bg=-
+   done in 63s  sent=20123 echoed=20123
+[46/120] web_serving_001 intensity=med bg=-
+   done in 86s  sent=19916 echoed=19916
+[47/120] voip_008 intensity=med bg=-
+   done in 51s  sent=20080 echoed=20080
+[48/120] ml_allreduce_009 intensity=med bg=-
+   done in 63s  sent=20085 echoed=20085
+[49/120] periodic_checkpoint_009 intensity=med bg=-
+   done in 55s  sent=19959 echoed=19959
+[50/120] parameter_server_004 intensity=med bg=-
+   done in 57s  sent=20197 echoed=20197
+[51/120] database_queries_002 intensity=med bg=-
+   done in 51s  sent=20063 echoed=20063
+[52/120] parameter_server_005 intensity=med bg=-
+   done in 57s  sent=20202 echoed=20202
+[53/120] log_aggregation_000 intensity=med bg=-
+   done in 55s  sent=20039 echoed=20039
+[54/120] idle_003 intensity=med bg=-
+   done in 48s  sent=19696 echoed=19696
+[55/120] database_queries_005 intensity=med bg=-
+   done in 51s  sent=19945 echoed=19945
+[56/120] parameter_server_001 intensity=med bg=-
+   done in 57s  sent=19915 echoed=19915
+[57/120] video_streaming_001 intensity=med bg=-
+   done in 55s  sent=20088 echoed=20088
+[58/120] database_queries_007 intensity=med bg=-
+   done in 51s  sent=19863 echoed=19863
+[59/120] bulk_transfer_007 intensity=med bg=-
+   done in 53s  sent=19841 echoed=19841
+[60/120] periodic_checkpoint_008 intensity=med bg=-
+   done in 55s  sent=20267 echoed=20267
+[61/120] voip_009 intensity=med bg=-
+   done in 51s  sent=19950 echoed=19950
+[62/120] database_queries_006 intensity=med bg=-
+   done in 51s  sent=20247 echoed=20247
+[63/120] log_aggregation_008 intensity=med bg=-
+   done in 55s  sent=20125 echoed=20125
+[64/120] video_streaming_003 intensity=med bg=-
+   done in 55s  sent=20090 echoed=20090
+[65/120] storage_replication_003 intensity=med bg=-
+   done in 51s  sent=20078 echoed=20078
+[66/120] ml_allreduce_003 intensity=med bg=-
+   done in 63s  sent=20142 echoed=20142
+[67/120] log_aggregation_006 intensity=med bg=-
+   done in 55s  sent=19850 echoed=19850
+[68/120] web_serving_007 intensity=med bg=-
+   done in 90s  sent=19905 echoed=19905
+[69/120] ml_allreduce_008 intensity=med bg=-
+   done in 63s  sent=20353 echoed=20353
+[70/120] mapreduce_shuffle_006 intensity=med bg=-
+   done in 53s  sent=19944 echoed=19944
+[71/120] idle_008 intensity=med bg=-
+   done in 48s  sent=20217 echoed=20217
+[72/120] database_queries_004 intensity=med bg=-
+   done in 51s  sent=20102 echoed=20102
+[73/120] voip_001 intensity=med bg=-
+   done in 51s  sent=19918 echoed=19918
+[74/120] mapreduce_shuffle_000 intensity=med bg=-
+   done in 52s  sent=19868 echoed=19868
+[75/120] idle_001 intensity=med bg=-
+   done in 48s  sent=19963 echoed=19963
+[76/120] ml_allreduce_006 intensity=med bg=-
+   done in 63s  sent=19946 echoed=19946
+[77/120] video_streaming_008 intensity=med bg=-
+   done in 55s  sent=20025 echoed=20025
+[78/120] parameter_server_007 intensity=med bg=-
+   done in 57s  sent=20076 echoed=20076
+[79/120] log_aggregation_005 intensity=med bg=-
+   done in 55s  sent=19797 echoed=19797
+[80/120] ml_allreduce_004 intensity=med bg=-
+   done in 63s  sent=20170 echoed=20170
+[81/120] video_streaming_007 intensity=med bg=-
+   done in 55s  sent=19775 echoed=19775
+[82/120] storage_replication_006 intensity=med bg=-
+   done in 51s  sent=19724 echoed=19724
+[83/120] bulk_transfer_001 intensity=med bg=-
+   done in 53s  sent=20014 echoed=20014
+[84/120] parameter_server_009 intensity=med bg=-
+   done in 57s  sent=20140 echoed=20140
+[85/120] storage_replication_007 intensity=med bg=-
+   done in 51s  sent=19972 echoed=19972
+[86/120] log_aggregation_007 intensity=med bg=-
+   done in 55s  sent=19997 echoed=19997
+[87/120] bulk_transfer_002 intensity=med bg=-
+   done in 53s  sent=19789 echoed=19789
+[88/120] storage_replication_001 intensity=med bg=-
+   done in 51s  sent=20031 echoed=20031
+[89/120] database_queries_000 intensity=med bg=-
+   done in 51s  sent=19949 echoed=19949
+[90/120] periodic_checkpoint_003 intensity=med bg=-
+   done in 55s  sent=19661 echoed=19661
+[91/120] mapreduce_shuffle_005 intensity=med bg=-
+   done in 53s  sent=20259 echoed=20259
+[92/120] video_streaming_009 intensity=med bg=-
+   done in 55s  sent=19761 echoed=19761
+[93/120] voip_002 intensity=med bg=-
+   done in 51s  sent=20143 echoed=20143
+[94/120] web_serving_004 intensity=med bg=-
+   done in 91s  sent=19906 echoed=19906
+[95/120] storage_replication_009 intensity=med bg=-
+   done in 51s  sent=20069 echoed=20069
+[96/120] log_aggregation_009 intensity=med bg=-
+   done in 55s  sent=19940 echoed=19940
+[97/120] bulk_transfer_000 intensity=med bg=-
+   done in 53s  sent=19884 echoed=19884
+[98/120] idle_000 intensity=med bg=-
+   done in 49s  sent=19974 echoed=19974
+[99/120] mapreduce_shuffle_007 intensity=med bg=-
+   done in 54s  sent=19738 echoed=19738
+[100/120] ml_allreduce_005 intensity=med bg=-
+   done in 63s  sent=19861 echoed=19861
+[101/120] database_queries_009 intensity=med bg=-
+   done in 51s  sent=19928 echoed=19928
+[102/120] bulk_transfer_003 intensity=med bg=-
+   done in 53s  sent=19974 echoed=19974
+[103/120] parameter_server_002 intensity=med bg=-
+   done in 57s  sent=19904 echoed=19904
+[104/120] periodic_checkpoint_002 intensity=med bg=-
+   done in 55s  sent=19904 echoed=19904
+[105/120] video_streaming_006 intensity=med bg=-
+   done in 55s  sent=19875 echoed=19875
+[106/120] storage_replication_000 intensity=med bg=-
+   done in 51s  sent=20315 echoed=20315
+[107/120] database_queries_008 intensity=med bg=-
+   done in 51s  sent=20076 echoed=20076
+[108/120] log_aggregation_003 intensity=med bg=-
+   done in 55s  sent=19984 echoed=19984
+[109/120] parameter_server_000 intensity=med bg=-
+   done in 57s  sent=20061 echoed=20061
+[110/120] ml_allreduce_007 intensity=med bg=-
+   done in 63s  sent=19988 echoed=19988
+[111/120] idle_005 intensity=med bg=-
+   done in 49s  sent=20016 echoed=20016
+[112/120] parameter_server_003 intensity=med bg=-
+   done in 57s  sent=20131 echoed=20131
+[113/120] periodic_checkpoint_005 intensity=med bg=-
+   done in 55s  sent=19959 echoed=19959
+[114/120] web_serving_002 intensity=med bg=-
+   done in 88s  sent=20056 echoed=20056
+[115/120] bulk_transfer_008 intensity=med bg=-
+   done in 53s  sent=20415 echoed=20415
+[116/120] voip_007 intensity=med bg=-
+   done in 51s  sent=19943 echoed=19943
+[117/120] storage_replication_002 intensity=med bg=-
+   done in 51s  sent=20007 echoed=20007
+[118/120] storage_replication_008 intensity=med bg=-
+   done in 51s  sent=19997 echoed=19997
+[119/120] mapreduce_shuffle_002 intensity=med bg=-
+   done in 52s  sent=19777 echoed=19777
+[120/120] periodic_checkpoint_007 intensity=med bg=-
+   done in 55s  sent=19982 echoed=19982
+[victim-defense] mode=none
+[collect] finished
+Waiting for slice . Slice state: StableOK
+Waiting for ssh in slice . ssh successful
+Running post boot config ... Done!
+[run_all] slice renewed until 2026-12-18 10:09:35 +0000
+
+===== phase 7/7: def_tenant =====
+[victim-defense] mode=none
+[collect] preflight probe: [probe] sent 1005, echoed 1005, lost 0 (0.00%) -> /tmp/preflight.csv
+[collect] 120 runs to do (0 already done) -> /home/fabric/work/fabric-sidechannel/data/def_tenant
+[collect] estimated time: 2.1 h
+[1/120] idle_009 intensity=med bg=-
+   done in 48s  sent=20163 echoed=20163
+[2/120] log_aggregation_001 intensity=med bg=-
+   done in 55s  sent=19859 echoed=19859
+[3/120] video_streaming_000 intensity=med bg=-
+   done in 55s  sent=20294 echoed=20294
+[4/120] voip_000 intensity=med bg=-
+   done in 51s  sent=19971 echoed=19971
+[5/120] parameter_server_008 intensity=med bg=-
+   done in 55s  sent=20182 echoed=20182
+[6/120] database_queries_001 intensity=med bg=-
+   done in 51s  sent=19931 echoed=19931
+[7/120] bulk_transfer_004 intensity=med bg=-
+   done in 53s  sent=20138 echoed=20138
+[8/120] mapreduce_shuffle_009 intensity=med bg=-
+   done in 51s  sent=19999 echoed=19999
+[9/120] web_serving_008 intensity=med bg=-
+   done in 51s  sent=20100 echoed=20100
+[10/120] periodic_checkpoint_000 intensity=med bg=-
+   done in 56s  sent=20304 echoed=20304
+[11/120] periodic_checkpoint_004 intensity=med bg=-
+   done in 56s  sent=20211 echoed=20211
+[12/120] voip_005 intensity=med bg=-
+   done in 51s  sent=20043 echoed=20043
+[13/120] video_streaming_002 intensity=med bg=-
+   done in 55s  sent=19888 echoed=19888
+[14/120] mapreduce_shuffle_008 intensity=med bg=-
+   done in 50s  sent=19964 echoed=19964
+[15/120] idle_004 intensity=med bg=-
+   done in 48s  sent=19937 echoed=19937
+[16/120] mapreduce_shuffle_001 intensity=med bg=-
+   done in 49s  sent=20155 echoed=20155
+[17/120] mapreduce_shuffle_003 intensity=med bg=-
+   done in 52s  sent=19900 echoed=19900
+[18/120] ml_allreduce_002 intensity=med bg=-
+   done in 52s  sent=20101 echoed=20101
+[19/120] voip_004 intensity=med bg=-
+   done in 51s  sent=19948 echoed=19948
+[20/120] bulk_transfer_009 intensity=med bg=-
+   done in 53s  sent=20248 echoed=20248
+[21/120] log_aggregation_002 intensity=med bg=-
+   done in 55s  sent=19900 echoed=19900
+[22/120] idle_006 intensity=med bg=-
+   done in 49s  sent=19832 echoed=19832
+[23/120] voip_006 intensity=med bg=-
+   done in 51s  sent=20025 echoed=20025
+[24/120] voip_003 intensity=med bg=-
+   done in 51s  sent=19891 echoed=19891
+[25/120] web_serving_009 intensity=med bg=-
+   done in 51s  sent=19923 echoed=19923
+[26/120] web_serving_006 intensity=med bg=-
+   done in 51s  sent=20128 echoed=20128
+[27/120] storage_replication_005 intensity=med bg=-
+   done in 53s  sent=20187 echoed=20187
+[28/120] ml_allreduce_000 intensity=med bg=-
+   done in 52s  sent=20067 echoed=20067
+[29/120] periodic_checkpoint_006 intensity=med bg=-
+   done in 56s  sent=19913 echoed=19913
+[30/120] web_serving_003 intensity=med bg=-
+   done in 51s  sent=20071 echoed=20071
+[31/120] video_streaming_004 intensity=med bg=-
+   done in 55s  sent=19913 echoed=19913
+[32/120] bulk_transfer_006 intensity=med bg=-
+   done in 53s  sent=20222 echoed=20222
+[33/120] log_aggregation_004 intensity=med bg=-
+   done in 55s  sent=20110 echoed=20110
+[34/120] bulk_transfer_005 intensity=med bg=-
+   done in 53s  sent=20293 echoed=20293
+[35/120] web_serving_005 intensity=med bg=-
+   done in 51s  sent=20046 echoed=20046
+[36/120] mapreduce_shuffle_004 intensity=med bg=-
+   done in 52s  sent=20200 echoed=20200
+[37/120] periodic_checkpoint_001 intensity=med bg=-
+   done in 55s  sent=19882 echoed=19882
+[38/120] storage_replication_004 intensity=med bg=-
+   done in 53s  sent=19929 echoed=19929
+[39/120] database_queries_003 intensity=med bg=-
+   done in 51s  sent=19949 echoed=19949
+[40/120] idle_002 intensity=med bg=-
+   done in 49s  sent=19928 echoed=19928
+[41/120] web_serving_000 intensity=med bg=-
+   done in 51s  sent=20140 echoed=20140
+[42/120] parameter_server_006 intensity=med bg=-
+   done in 55s  sent=19730 echoed=19730
+[43/120] idle_007 intensity=med bg=-
+   done in 48s  sent=20047 echoed=20047
+[44/120] video_streaming_005 intensity=med bg=-
+   done in 55s  sent=20004 echoed=20004
+[45/120] ml_allreduce_001 intensity=med bg=-
+   done in 53s  sent=20123 echoed=20123
+[46/120] web_serving_001 intensity=med bg=-
+   done in 51s  sent=19916 echoed=19916
+[47/120] voip_008 intensity=med bg=-
+   done in 51s  sent=20080 echoed=20080
+[48/120] ml_allreduce_009 intensity=med bg=-
+   done in 55s  sent=20085 echoed=20085
+[49/120] periodic_checkpoint_009 intensity=med bg=-
+   done in 55s  sent=19959 echoed=19959
+[50/120] parameter_server_004 intensity=med bg=-
+   done in 55s  sent=20197 echoed=20197
+[51/120] database_queries_002 intensity=med bg=-
+   done in 51s  sent=20063 echoed=20063
+[52/120] parameter_server_005 intensity=med bg=-
+   done in 55s  sent=20202 echoed=20202
+[53/120] log_aggregation_000 intensity=med bg=-
+   done in 55s  sent=20039 echoed=20039
+[54/120] idle_003 intensity=med bg=-
+   done in 49s  sent=19696 echoed=19696
+[55/120] database_queries_005 intensity=med bg=-
+   done in 51s  sent=19945 echoed=19945
+[56/120] parameter_server_001 intensity=med bg=-
+   done in 55s  sent=19915 echoed=19915
+[57/120] video_streaming_001 intensity=med bg=-
+   done in 55s  sent=20088 echoed=20088
+[58/120] database_queries_007 intensity=med bg=-
+   done in 51s  sent=19863 echoed=19863
+[59/120] bulk_transfer_007 intensity=med bg=-
+   done in 53s  sent=19841 echoed=19841
+[60/120] periodic_checkpoint_008 intensity=med bg=-
+   done in 56s  sent=20267 echoed=20267
+[61/120] voip_009 intensity=med bg=-
+   done in 51s  sent=19950 echoed=19950
+[62/120] database_queries_006 intensity=med bg=-
+   done in 51s  sent=20247 echoed=20247
+[63/120] log_aggregation_008 intensity=med bg=-
+   done in 55s  sent=20125 echoed=20125
+[64/120] video_streaming_003 intensity=med bg=-
+   done in 55s  sent=20090 echoed=20090
+[65/120] storage_replication_003 intensity=med bg=-
+   done in 53s  sent=20078 echoed=20078
+[66/120] ml_allreduce_003 intensity=med bg=-
+   done in 52s  sent=20142 echoed=20142
+[67/120] log_aggregation_006 intensity=med bg=-
+   done in 55s  sent=19850 echoed=19850
+[68/120] web_serving_007 intensity=med bg=-
+   done in 51s  sent=19905 echoed=19905
+[69/120] ml_allreduce_008 intensity=med bg=-
+   done in 52s  sent=20353 echoed=20353
+[70/120] mapreduce_shuffle_006 intensity=med bg=-
+   done in 54s  sent=19944 echoed=19944
+[71/120] idle_008 intensity=med bg=-
+   done in 48s  sent=20217 echoed=20217
+[72/120] database_queries_004 intensity=med bg=-
+   done in 51s  sent=20102 echoed=20102
+[73/120] voip_001 intensity=med bg=-
+   done in 51s  sent=19918 echoed=19918
+[74/120] mapreduce_shuffle_000 intensity=med bg=-
+   done in 52s  sent=19868 echoed=19868
+[75/120] idle_001 intensity=med bg=-
+   done in 49s  sent=19963 echoed=19963
+[76/120] ml_allreduce_006 intensity=med bg=-
+   done in 54s  sent=19946 echoed=19946
+[77/120] video_streaming_008 intensity=med bg=-
+   done in 55s  sent=20025 echoed=20025
+[78/120] parameter_server_007 intensity=med bg=-
+   done in 55s  sent=20076 echoed=20076
+[79/120] log_aggregation_005 intensity=med bg=-
+   done in 55s  sent=19797 echoed=19797
+[80/120] ml_allreduce_004 intensity=med bg=-
+   done in 53s  sent=20170 echoed=20170
+[81/120] video_streaming_007 intensity=med bg=-
+   done in 55s  sent=19775 echoed=19775
+[82/120] storage_replication_006 intensity=med bg=-
+   done in 53s  sent=19724 echoed=19724
+[83/120] bulk_transfer_001 intensity=med bg=-
+   done in 53s  sent=20014 echoed=20014
+[84/120] parameter_server_009 intensity=med bg=-
+   done in 55s  sent=20140 echoed=20140
+[85/120] storage_replication_007 intensity=med bg=-
+   done in 53s  sent=19972 echoed=19972
+[86/120] log_aggregation_007 intensity=med bg=-
+   done in 55s  sent=19997 echoed=19997
+[87/120] bulk_transfer_002 intensity=med bg=-
+   done in 53s  sent=19789 echoed=19789
+[88/120] storage_replication_001 intensity=med bg=-
+   done in 53s  sent=20031 echoed=20031
+[89/120] database_queries_000 intensity=med bg=-
+   done in 51s  sent=19949 echoed=19949
+[90/120] periodic_checkpoint_003 intensity=med bg=-
+   done in 55s  sent=19661 echoed=19661
+[91/120] mapreduce_shuffle_005 intensity=med bg=-
+   done in 52s  sent=20259 echoed=20259
+[92/120] video_streaming_009 intensity=med bg=-
+   done in 55s  sent=19761 echoed=19761
+[93/120] voip_002 intensity=med bg=-
+   done in 51s  sent=20142 echoed=20142
+[94/120] web_serving_004 intensity=med bg=-
+   done in 51s  sent=19906 echoed=19906
+[95/120] storage_replication_009 intensity=med bg=-
+   done in 53s  sent=20069 echoed=20069
+[96/120] log_aggregation_009 intensity=med bg=-
+   done in 55s  sent=19940 echoed=19940
+[97/120] bulk_transfer_000 intensity=med bg=-
+   done in 53s  sent=19884 echoed=19884
+[98/120] idle_000 intensity=med bg=-
+   done in 48s  sent=19974 echoed=19974
+[99/120] mapreduce_shuffle_007 intensity=med bg=-
+   done in 50s  sent=19738 echoed=19738
+[100/120] ml_allreduce_005 intensity=med bg=-
+   done in 53s  sent=19861 echoed=19861
+[101/120] database_queries_009 intensity=med bg=-
+   done in 51s  sent=19928 echoed=19928
+[102/120] bulk_transfer_003 intensity=med bg=-
+   done in 53s  sent=19974 echoed=19974
+[103/120] parameter_server_002 intensity=med bg=-
+   done in 55s  sent=19904 echoed=19904
+[104/120] periodic_checkpoint_002 intensity=med bg=-
+   done in 55s  sent=19904 echoed=19904
+[105/120] video_streaming_006 intensity=med bg=-
+   done in 55s  sent=19875 echoed=19875
+[106/120] storage_replication_000 intensity=med bg=-
+   done in 53s  sent=20315 echoed=20315
+[107/120] database_queries_008 intensity=med bg=-
+   done in 51s  sent=20076 echoed=20076
+[108/120] log_aggregation_003 intensity=med bg=-
+   done in 55s  sent=19984 echoed=19984
+[109/120] parameter_server_000 intensity=med bg=-
+   done in 55s  sent=20061 echoed=20061
+[110/120] ml_allreduce_007 intensity=med bg=-
+   done in 53s  sent=19988 echoed=19988
+[111/120] idle_005 intensity=med bg=-
+   done in 48s  sent=20016 echoed=20016
+[112/120] parameter_server_003 intensity=med bg=-
+   done in 55s  sent=20131 echoed=20131
+[113/120] periodic_checkpoint_005 intensity=med bg=-
+   done in 55s  sent=19959 echoed=19959
+[114/120] web_serving_002 intensity=med bg=-
+   done in 51s  sent=20056 echoed=20056
+[115/120] bulk_transfer_008 intensity=med bg=-
+   done in 53s  sent=20415 echoed=20415
+[116/120] voip_007 intensity=med bg=-
+   done in 51s  sent=19943 echoed=19943
+[117/120] storage_replication_002 intensity=med bg=-
+   done in 53s  sent=20007 echoed=20007
+[118/120] storage_replication_008 intensity=med bg=-
+   done in 53s  sent=19997 echoed=19997
+[119/120] mapreduce_shuffle_002 intensity=med bg=-
+   done in 50s  sent=19777 echoed=19777
+[120/120] periodic_checkpoint_007 intensity=med bg=-
+   done in 55s  sent=19982 echoed=19982
+[collect] finished
+[victim-defense] mode=none
+{'defense': 'none', 'victim_alone_mbps': 95.31977002878627, 'victim_shared_mbps': 95.10917097697573, 'observer_shared_mbps': nan, 'victim_rtt_ms': 17.437}
+[victim-defense] mode=none
+{'defense': 'switch-tenant', 'victim_alone_mbps': 66.68712043493315, 'victim_shared_mbps': 66.69943040825615, 'observer_shared_mbps': nan, 'victim_rtt_ms': 25.054}
+[victim-defense] mode=shape
+{'defense': 'victim-shape', 'victim_alone_mbps': 38.18347230240916, 'victim_shared_mbps': 38.16222950718327, 'observer_shared_mbps': nan, 'victim_rtt_ms': 1.344}
+[victim-defense] mode=pad
+{'defense': 'victim-pad', 'victim_alone_mbps': 38.1427001776971, 'victim_shared_mbps': 38.1330835864774, 'observer_shared_mbps': nan, 'victim_rtt_ms': 1.467}
+[victim-defense] mode=none
+[cost] wrote results/defense_cost.csv
+[run_all] all phases finished

@@ -1,0 +1,13 @@
+,bulk_transfer,database_queries,idle,log_aggregation,mapreduce_shuffle,ml_allreduce,parameter_server,periodic_checkpoint,storage_replication,video_streaming,voip,web_serving
+bulk_transfer,52,0,0,0,0,0,0,0,0,0,0,0
+database_queries,0,45,0,0,0,0,0,0,0,0,0,4
+idle,0,0,51,1,0,0,0,0,0,0,0,0
+log_aggregation,0,0,0,38,0,0,0,0,0,0,13,0
+mapreduce_shuffle,0,0,0,0,50,0,0,0,0,0,0,0
+ml_allreduce,0,0,0,0,0,51,0,0,0,0,0,0
+parameter_server,0,0,0,0,0,0,53,0,0,0,0,0
+periodic_checkpoint,39,0,0,0,0,0,0,13,0,0,0,0
+storage_replication,12,0,0,0,0,0,0,0,39,0,0,0
+video_streaming,0,36,0,0,0,0,0,0,0,0,0,15
+voip,0,0,0,27,0,0,0,0,0,0,28,0
+web_serving,0,0,0,0,0,0,0,0,0,0,0,50

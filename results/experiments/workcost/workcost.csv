@@ -1,0 +1,11 @@
+label,unit,none,switch-tenant,victim-pad,victim-shape,none (x none),switch-tenant (x none),victim-pad (x none),victim-shape (x none)
+bulk_transfer,Mbit/s,95.09,66.81,38.2,38.2,1.0,0.7,0.4,0.4
+database_queries,transactions/s,399.23,399.49,400.52,401.05,1.0,1.0,1.0,1.0
+log_aggregation,MB collected,20.55,20.54,20.54,20.53,1.0,1.0,1.0,1.0
+mapreduce_shuffle,phases,7.65,7.1,4.0,4.0,1.0,0.93,0.52,0.52
+ml_allreduce,rounds,15.85,12.0,5.0,5.0,1.0,0.76,0.32,0.32
+parameter_server,rounds,12.0,9.0,4.0,4.0,1.0,0.75,0.33,0.33
+periodic_checkpoint,checkpoints,6.05,6.0,4.0,4.0,1.0,0.99,0.66,0.66
+storage_replication,replication rounds,10.0,10.0,7.0,7.0,1.0,1.0,0.7,0.7
+video_streaming,MB received,48.18,48.21,48.18,48.15,1.0,1.0,1.0,1.0
+web_serving,requests,4805.3,4766.2,4766.2,4763.5,1.0,0.99,0.99,0.99

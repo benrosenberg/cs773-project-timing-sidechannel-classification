@@ -1,0 +1,2 @@
+model,folds,win_acc,win_macro_f1,run_acc,run_macro_f1
+rf,5,0.7144702842377261,0.7117924420224013,0.775,0.7743386243386244

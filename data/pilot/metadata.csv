@@ -1,0 +1,13 @@
+run_id,label,background,intensity,rep,seed,trunk_mode,victim_defense,start_unix,probe_seconds,probe_rate,sent,echoed,file
+mapreduce_shuffle_000,mapreduce_shuffle,,med,0,1047664193,droptail,none,1797110123,20,500,10056,10056,raw/mapreduce_shuffle_000.csv
+idle_000,idle,,med,0,60875732,droptail,none,1797110157,20,500,10179,10179,raw/idle_000.csv
+bulk_transfer_000,bulk_transfer,,med,0,837108038,droptail,none,1797110187,20,500,10086,10085,raw/bulk_transfer_000.csv
+log_aggregation_000,log_aggregation,,med,0,929360195,droptail,none,1797110221,20,500,9761,9761,raw/log_aggregation_000.csv
+ml_allreduce_000,ml_allreduce,,med,0,4522707,droptail,none,1797110258,20,500,10034,10033,raw/ml_allreduce_000.csv
+parameter_server_000,parameter_server,,med,0,956461718,droptail,none,1797110291,20,500,10156,10156,raw/parameter_server_000.csv
+web_serving_000,web_serving,,med,0,571940513,droptail,none,1797110328,20,500,9913,9913,raw/web_serving_000.csv
+storage_replication_000,storage_replication,,med,0,491263128,droptail,none,1797110361,20,500,9985,9985,raw/storage_replication_000.csv
+database_queries_000,database_queries,,med,0,219531151,droptail,none,1797110395,20,500,10211,10211,raw/database_queries_000.csv
+periodic_checkpoint_000,periodic_checkpoint,,med,0,681674953,droptail,none,1797110428,20,500,10124,10124,raw/periodic_checkpoint_000.csv
+voip_000,voip,,med,0,65691502,droptail,none,1797110465,20,500,10003,10003,raw/voip_000.csv
+video_streaming_000,video_streaming,,med,0,47936369,droptail,none,1797110498,20,500,9938,9938,raw/video_streaming_000.csv

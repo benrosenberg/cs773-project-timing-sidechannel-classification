@@ -1,0 +1,17 @@
+{
+ "state": "finished",
+ "phase": null,
+ "phase_index": 7,
+ "n_phases": 7,
+ "done": [
+  "base",
+  "int_low",
+  "int_high",
+  "mixed",
+  "def_vshape",
+  "def_vpad",
+  "def_tenant",
+  "defense_cost"
+ ],
+ "updated": "2026-12-13 12:03:56"
+}

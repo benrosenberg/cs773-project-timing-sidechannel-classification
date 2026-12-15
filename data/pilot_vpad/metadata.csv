@@ -1,0 +1,3 @@
+run_id,label,background,intensity,rep,seed,trunk_mode,victim_defense,start_unix,probe_seconds,probe_rate,sent,echoed,file
+bulk_transfer_000,bulk_transfer,,med,0,135520872,droptail,pad,1797110544,20,500,10071,10071,raw/bulk_transfer_000.csv
+idle_000,idle,,med,0,547756574,droptail,pad,1797110578,20,500,10016,10016,raw/idle_000.csv

@@ -1,0 +1,2 @@
+train,test,win_acc,win_f1,run_acc
+mixed,int_low,0.10696920583468396,0.06085307997072703,0.09375
